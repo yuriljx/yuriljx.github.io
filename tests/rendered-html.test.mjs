@@ -51,7 +51,7 @@ test("server-renders the CV-aligned academic portfolio", async () => {
   assert.match(html, /class="hero-title-word/);
   assert.match(html, /Peer-reviewed journal articles/);
   assert.match(html, /First-author articles/);
-  assert.match(html, /Manuscripts submitted \/ under review/);
+  assert.match(html, /Listed preprints and manuscripts in review/);
   assert.match(html, /PI grant proposals under review/);
   assert.match(html, /class="live-figure"/);
   assert.match(html, /role="tablist"/);
@@ -75,8 +75,9 @@ test("server-renders the CV-aligned academic portfolio", async () => {
   assert.match(html, /doi\.org\/10\.2503\/hortj\.SZD-110/);
   assert.match(html, /95\(3\), 378–388/);
   assert.match(html, /Plant, Cell &amp; Environment/);
-  assert.match(html, /Target-family phenotyping improves genomic prediction and selection under fixed record budgets/);
-  assert.match(html, /<i>Theoretical and Applied Genetics<\/i><span class="ms-status">Submitted · Nov 2026 · sole author/);
+  assert.match(html, /Phenotyping part of the target family improves within-family genomic prediction in rice nested association mapping families/);
+  assert.match(html, /<i>Research Square<\/i><span class="ms-status">Preprint · Oct 2026 · sole author/);
+  assert.doesNotMatch(html, /Theoretical and Applied Genetics/);
   assert.match(html, /10\.21203\/rs\.3\.rs-11533831\/v1/);
 
   // Software: three open packages, four showcase tools, STRIDE-DH retired.
