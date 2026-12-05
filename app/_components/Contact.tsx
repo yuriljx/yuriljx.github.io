@@ -49,6 +49,7 @@ export default function Contact({ locale }: { locale: Locale }) {
             <span className="sr-only" aria-live="polite">{copied ? tx(ui.copied, locale) : ""}</span>
           </button>
         </span>
+        <a href="mailto:yuriljx@gmail.com">yuriljx@gmail.com</a>
         <a href={profile.orcidUrl} target="_blank" rel="noreferrer">ORCID {profile.orcid} <ArrowOut /></a>
         <a href={profile.scholarUrl} target="_blank" rel="noreferrer">Google Scholar <ArrowOut /></a>
         <a href={profile.researchmapUrl} target="_blank" rel="noreferrer">researchmap <ArrowOut /></a>

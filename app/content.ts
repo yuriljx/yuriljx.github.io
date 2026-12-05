@@ -36,7 +36,7 @@ export const profile = {
 export const keyNumbers = [
   { value: 8, label: localize("Peer-reviewed journal articles", "篇同行评审期刊论文", "査読付き原著論文") },
   { value: 4, label: localize("First-author articles", "篇第一作者论文", "筆頭著者論文") },
-  { value: 3, label: localize("Listed preprints and manuscripts in review", "篇本站所列预印本及在审稿件", "本サイトに掲載したプレプリント・審査中の原稿") },
+  { value: 4, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
   { value: 2, label: localize("PI grant proposals under review", "项主持基金申请在审", "研究代表者として審査中の助成申請") },
 ] as const;
 
@@ -847,8 +847,8 @@ export const funding = {
 };
 
 export const service = [
-  { label: localize("Peer review", "同行评审", "査読"), text: localize("9 peer-review reports completed in 2026 on 8 manuscripts across 4 journals (all verified by Web of Science): BMC Plant Biology, Scientific Reports, Postharvest Biology and Technology, and Discover Plants", "2026 年为 4 本期刊的 8 篇稿件完成 9 份审稿报告，均获 Web of Science 核验：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants", "2026年に4誌の原稿8編に対し査読報告9件を提出（すべてWeb of Scienceで確認済み）：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants") },
-  { label: localize("Memberships", "学会", "所属学会"), text: localize("Japanese Society for Horticultural Science; International Society for Horticultural Science", "日本园艺学会（JSHS）；国际园艺学会（ISHS）", "園芸学会（JSHS）、国際園芸学会（ISHS）") },
+  { label: localize("Peer review", "同行评审", "査読"), text: localize("12 reports on 11 manuscripts across 6 journals in 2026 (9 verified on Web of Science): BMC Plant Biology, Scientific Reports, Postharvest Biology and Technology, Discover Plants, Smart Agricultural Technology, and The Horticulture Journal", "2026 年为 6 本期刊的 11 篇稿件完成 12 份审稿报告，其中 9 份已获 Web of Science 核验：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology、The Horticulture Journal", "2026年に6誌の原稿11編に対し査読報告12件を提出（うち9件はWeb of Scienceで確認済み）：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology、The Horticulture Journal") },
+  { label: localize("Memberships", "学会", "所属学会"), text: localize("Japanese Society for Horticultural Science; International Society for Horticultural Science; Japanese Society of Breeding", "日本园艺学会（JSHS）；国际园艺学会（ISHS）；日本育种学会（JSB）", "園芸学会（JSHS）、国際園芸学会（ISHS）、日本育種学会（JSB）") },
   { label: localize("Languages", "语言", "言語"), text: localize("Chinese (native); English (fluent); Japanese (professional working proficiency)", "中文（母语）；英语（流利）；日语（工作熟练）", "中国語（母語）、英語（流暢）、日本語（業務上支障なし）") },
 ] as const;
 
