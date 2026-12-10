@@ -52,7 +52,7 @@ test("server-renders the CV-aligned academic portfolio", async () => {
   assert.match(html, /Peer-reviewed journal articles/);
   assert.match(html, /First-author articles/);
   assert.match(html, /<dd><span[^>]*>4<\/span><\/dd><dt>Preprints and manuscripts in review<\/dt>/);
-  assert.match(html, /12 reports on 11 manuscripts across 6 journals in 2026 \(9 verified on Web of Science\)/);
+  assert.match(html, /12 reports on 11 manuscripts across 6 journals in 2026 \(all verified on Web of Science\)/);
   assert.match(html, /Smart Agricultural Technology, and The Horticulture Journal/);
   assert.match(html, /Japanese Society of Breeding/);
   assert.match(html, /href="mailto:yuriljx@gmail\.com"/);
