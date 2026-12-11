@@ -49,9 +49,9 @@ test("server-renders the CV-aligned academic portfolio", async () => {
 
   // Hero and key numbers.
   assert.match(html, /class="hero-title-word/);
-  assert.match(html, /Peer-reviewed journal articles/);
+  assert.match(html, /<dd><span[^>]*>8<\/span><\/dd><dt>Published peer-reviewed journal articles<\/dt>/);
   assert.match(html, /First-author articles/);
-  assert.match(html, /<dd><span[^>]*>4<\/span><\/dd><dt>Preprints and manuscripts in review<\/dt>/);
+  assert.match(html, /<dd><span[^>]*>3<\/span><\/dd><dt>Preprints and manuscripts in review<\/dt>/);
   assert.match(html, /12 reports on 11 manuscripts across 6 journals in 2026 \(all verified on Web of Science\)/);
   assert.match(html, /Smart Agricultural Technology, and The Horticulture Journal/);
   assert.match(html, /Japanese Society of Breeding/);
@@ -78,7 +78,8 @@ test("server-renders the CV-aligned academic portfolio", async () => {
   assert.equal((html.match(/class="publication-item is-first"/g) ?? []).length, 4);
   assert.match(html, /doi\.org\/10\.2503\/hortj\.SZD-110/);
   assert.match(html, /95\(3\), 378–388/);
-  assert.match(html, /Plant, Cell &amp; Environment/);
+  assert.match(html, /Accepted for publication<small>1<\/small>.*Plant, Cell &amp; Environment<\/i><span class="ms-status">Accepted · Dec 2026<\/span>.*Preprint \/ Submitted &amp; under review<small>2<\/small>/s);
+  assert.doesNotMatch(html, /Plant, Cell &amp; Environment<\/i><span class="ms-status">Revised manuscript under review/);
   assert.match(html, /Phenotyping part of the target family improves within-family genomic prediction in rice nested association mapping families/);
   assert.match(html, /<i>Research Square<\/i><span class="ms-status">Preprint · Oct 2026 · sole author/);
   assert.doesNotMatch(html, /Theoretical and Applied Genetics/);

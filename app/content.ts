@@ -34,9 +34,9 @@ export const profile = {
 };
 
 export const keyNumbers = [
-  { value: 8, label: localize("Peer-reviewed journal articles", "篇同行评审期刊论文", "査読付き原著論文") },
+  { value: 8, label: localize("Published peer-reviewed journal articles", "篇已发表同行评审期刊论文", "掲載済み査読付き原著論文") },
   { value: 4, label: localize("First-author articles", "篇第一作者论文", "筆頭著者論文") },
-  { value: 4, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
+  { value: 3, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
   { value: 2, label: localize("PI grant proposals under review", "项主持基金申请在审", "研究代表者として審査中の助成申請") },
 ] as const;
 
@@ -340,6 +340,17 @@ export const publications = [
   },
 ] as const;
 
+export const acceptedManuscripts = [
+  {
+    id: "M1",
+    authors: ["Liu, Z.", "Wei, X.", "Zhang, B.", "Li, J.", "Hao, C.", "Guo, H.", "Zhu, S.", "Wang, X.", "Dong, T.", "Zheng, S.", "Bai, J.", "Li, B."],
+    self: 3,
+    title: "*Arabidopsis* TTM3 facilitates PIN cycling by modulating clathrin-mediated trafficking",
+    journal: "Plant, Cell & Environment",
+    status: localize("Accepted · Dec 2026", "已接收 · 2026 年 12 月", "採択済み・2026年12月"),
+  },
+] as const;
+
 export const manuscripts = [
   {
     id: "M3",
@@ -350,14 +361,6 @@ export const manuscripts = [
     status: localize("Preprint · Oct 2026 · sole author", "预印本 · 2026 年 10 月 · 独著", "査読前プレプリント・2026年10月・単著"),
     preprint: { label: localize("Preprint (DOI)", "预印本（DOI）", "プレプリント（DOI）"), href: "https://doi.org/10.21203/rs.3.rs-11533831/v1" },
     extra: { label: localize("Reproduction package", "复现软件包", "再現パッケージ"), href: "https://doi.org/10.5281/zenodo.23438608" },
-  },
-  {
-    id: "M1",
-    authors: ["Liu, Z.", "Wei, X.", "Zhang, B.", "Li, J.", "Hao, C.", "Guo, H.", "Zhu, S.", "Wang, X.", "Dong, T.", "Zheng, S.", "Bai, J.", "Li, B."],
-    self: 3,
-    title: "*Arabidopsis* TTM3 facilitates PIN cycling by modulating clathrin-mediated trafficking",
-    journal: "Plant, Cell & Environment",
-    status: localize("Revised manuscript under review · Oct 2026", "修改稿在审 · 2026 年 10 月", "修正稿審査中・2026年10月"),
   },
   {
     id: "M2",

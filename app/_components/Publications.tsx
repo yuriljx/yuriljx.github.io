@@ -2,6 +2,7 @@
 
 import { Fragment, useMemo, useState, type ReactNode } from "react";
 import {
+  acceptedManuscripts,
   localize,
   manuscripts,
   profile,
@@ -18,9 +19,9 @@ type Filter = "all" | "first" | PublicationTopic;
 const ui = {
   title: localize("Publications", "论文发表", "論文"),
   intro: localize(
-    "Eight peer-reviewed journal articles, four as first author. Author order as published; my name is highlighted.",
-    "同行评审期刊论文 8 篇，其中第一作者 4 篇。作者顺序依正式出版记录，本人姓名以高亮标出。",
-    "査読付き原著論文8報（うち筆頭著者4報）。著者順は出版時のとおりで、本人を強調表示しています。",
+    "Eight published peer-reviewed journal articles, four as first author. Author order as published; my name is highlighted.",
+    "已发表同行评审期刊论文 8 篇，其中第一作者 4 篇。作者顺序依正式出版记录，本人姓名以高亮标出。",
+    "掲載済み査読付き原著論文8報（うち筆頭著者4報）。著者順は出版時のとおりで、本人を強調表示しています。",
   ),
   all: localize("All", "全部", "すべて"),
   first: localize("First author", "第一作者", "筆頭著者"),
@@ -31,6 +32,7 @@ const ui = {
   copy: localize("Copy citation", "复制引用", "引用をコピー"),
   copied: localize("Copied", "已复制", "コピーしました"),
   code: localize("Code", "代码", "コード"),
+  accepted: localize("Accepted for publication", "已接收待发表", "掲載決定"),
   review: localize("Preprint / Submitted & under review", "预印本 / 已投稿与在审稿件", "プレプリント・投稿中・審査中"),
   scholar: localize("Full record on Google Scholar", "在 Google Scholar 查看完整记录", "Google Scholar で全記録を見る"),
   orcid: localize("ORCID record", "ORCID 记录", "ORCID 記録"),
@@ -144,30 +146,35 @@ export default function Publications({ locale }: { locale: Locale }) {
         ))}
       </ol>
 
-      <div className="manuscripts" data-reveal>
-        <h3 className="sub-heading">{tx(ui.review, locale)}<small>{manuscripts.length}</small></h3>
-        <ol>
-          {manuscripts.map((m) => (
-            <li key={m.id}>
-              <span className="ms-id">{m.id}</span>
-              <div>
-                <p className="ms-title"><RichTitle text={m.title} /></p>
-                <Authors authors={m.authors} self={m.self} />
-                <p className="ms-venue">
-                  <i>{m.journal}</i>
-                  <span className="ms-status">{tx(m.status, locale)}</span>
-                  {"preprint" in m && m.preprint && (
-                    <a href={m.preprint.href} target="_blank" rel="noreferrer">{tx(m.preprint.label, locale)} <ArrowOut /></a>
-                  )}
-                  {"extra" in m && m.extra && (
-                    <a href={m.extra.href} target="_blank" rel="noreferrer">{tx(m.extra.label, locale)} <ArrowOut /></a>
-                  )}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
+      {([
+        { heading: ui.accepted, entries: acceptedManuscripts },
+        { heading: ui.review, entries: manuscripts },
+      ] as const).map(({ heading, entries }) => (
+        <div className="manuscripts" key={heading.en} data-reveal>
+          <h3 className="sub-heading">{tx(heading, locale)}<small>{entries.length}</small></h3>
+          <ol>
+            {entries.map((m) => (
+              <li key={m.id}>
+                <span className="ms-id">{m.id}</span>
+                <div>
+                  <p className="ms-title"><RichTitle text={m.title} /></p>
+                  <Authors authors={m.authors} self={m.self} />
+                  <p className="ms-venue">
+                    <i>{m.journal}</i>
+                    <span className="ms-status">{tx(m.status, locale)}</span>
+                    {"preprint" in m && m.preprint && (
+                      <a href={m.preprint.href} target="_blank" rel="noreferrer">{tx(m.preprint.label, locale)} <ArrowOut /></a>
+                    )}
+                    {"extra" in m && m.extra && (
+                      <a href={m.extra.href} target="_blank" rel="noreferrer">{tx(m.extra.label, locale)} <ArrowOut /></a>
+                    )}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
 
       <div className="section-links" data-reveal>
         <a href={profile.scholarUrl} target="_blank" rel="noreferrer">{tx(ui.scholar, locale)} <ArrowOut /></a>
