@@ -36,7 +36,7 @@ export const profile = {
 export const keyNumbers = [
   { value: 8, label: localize("Published peer-reviewed journal articles", "篇已发表同行评审期刊论文", "掲載済み査読付き原著論文") },
   { value: 4, label: localize("First-author articles", "篇第一作者论文", "筆頭著者論文") },
-  { value: 3, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
+  { value: 2, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
   { value: 2, label: localize("PI grant proposals under review", "项主持基金申请在审", "研究代表者として審査中の助成申請") },
 ] as const;
 
@@ -166,9 +166,9 @@ export const researchThemes = [
       "普通の圃場写真で、ノギスに代わって果実の一季節の成長を追えるか。",
     ),
     body: localize(
-      "An end-to-end pipeline recovers grape-berry growth curves from field photographs: object detection (YOLOv8), scale conversion, biology-informed smoothing and double-sigmoid fitting. As co-author, I contributed to related image-based studies on RGB estimation of haskap fruit quality, apple cultivar recognition and foundation-model-assisted leaf and stomatal phenotyping of blueberry (under review).",
-      "建立从普通田间照片恢复葡萄果粒生长曲线的完整流程：目标检测（YOLOv8）、尺度换算、生物学约束平滑与双 S 型拟合。作为合作作者，参与蓝靛果 RGB 品质估算、苹果品种识别，以及基础模型辅助的蓝莓叶片与气孔表型品种分类（在审）等相关图像研究。",
-      "圃場写真からブドウ果粒の成長曲線を復元する一貫したパイプラインを構築しました：物体検出（YOLOv8）、スケール換算、生物学的制約付き平滑化、二重シグモイド曲線の当てはめ。共著者として、ハスカップのRGB品質推定、リンゴ品種識別、基盤モデルを用いたブルーベリーの葉・気孔表現型（審査中）など、関連する画像研究にも参加しています。",
+      "An end-to-end pipeline recovers grape-berry growth curves from field photographs: object detection (YOLOv8), scale conversion, biology-informed smoothing and double-sigmoid fitting. As co-author, I contributed to related image-based studies on RGB estimation of haskap fruit quality, apple cultivar recognition and foundation-model-assisted leaf and stomatal phenotyping of blueberry (accepted, Hortic. J.).",
+      "建立从普通田间照片恢复葡萄果粒生长曲线的完整流程：目标检测（YOLOv8）、尺度换算、生物学约束平滑与双 S 型拟合。作为合作作者，参与蓝靛果 RGB 品质估算、苹果品种识别，以及基础模型辅助的蓝莓叶片与气孔表型品种分类（已接收，Hortic. J.）等相关图像研究。",
+      "圃場写真からブドウ果粒の成長曲線を復元する一貫したパイプラインを構築しました：物体検出（YOLOv8）、スケール換算、生物学的制約付き平滑化、二重シグモイド曲線の当てはめ。共著者として、ハスカップのRGB品質推定、リンゴ品種識別、基盤モデルを用いたブルーベリーの葉・気孔表現型（The Horticulture Journal 採択済み）など、関連する画像研究にも参加しています。",
     ),
     evidence: [
       { value: "0.931", label: localize("Detection mAP50 (validation set)", "检测 mAP50（验证集）", "検出 mAP50（検証用データ）") },
@@ -349,11 +349,27 @@ export const acceptedManuscripts = [
     journal: "Plant, Cell & Environment",
     status: localize("Accepted · Dec 2026", "已接收 · 2026 年 12 月", "採択済み・2026年12月"),
   },
+  {
+    id: "M2",
+    authors: ["Meng, X.", "Nakano, A.", "Zhang, J.", "Li, J.", "Guo, W.", "Li, J.", "Hoshino, Y."],
+    self: 3,
+    title: "Foundation-model-assisted leaf and stomatal phenotyping for cultivar classification in field-grown young blueberries",
+    journal: "The Horticulture Journal",
+    status: localize("Accepted · Dec 2026", "已接收 · 2026 年 12 月", "採択済み・2026年12月"),
+  },
 ] as const;
 
 export const manuscripts = [
   {
     id: "M3",
+    authors: ["Meng, X.", "Zhang, J.", "Li, J.", "Nakano, A.", "Yamagishi, M.", "Hoshino, Y."],
+    self: 2,
+    title: "From pixels to spatial patterns: deep learning-enabled phenotyping shows that chromosome doubling scales up stomatal spatial patterns in *Lilium leichtlinii*",
+    journal: "Plant Phenomics",
+    status: localize("Revised manuscript under review · Nov 2026", "修改稿在审 · 2026 年 11 月", "修正稿審査中・2026年11月"),
+  },
+  {
+    id: "M4",
     authors: ["Li, J."],
     self: 0,
     title: "Phenotyping part of the target family improves within-family genomic prediction in rice nested association mapping families",
@@ -361,14 +377,6 @@ export const manuscripts = [
     status: localize("Preprint · Oct 2026 · sole author", "预印本 · 2026 年 10 月 · 独著", "査読前プレプリント・2026年10月・単著"),
     preprint: { label: localize("Preprint (DOI)", "预印本（DOI）", "プレプリント（DOI）"), href: "https://doi.org/10.21203/rs.3.rs-11533831/v1" },
     extra: { label: localize("Reproduction package", "复现软件包", "再現パッケージ"), href: "https://doi.org/10.5281/zenodo.23438608" },
-  },
-  {
-    id: "M2",
-    authors: ["Meng, X.", "Nakano, A.", "Zhang, J.", "Li, J.", "Guo, W.", "Li, J.", "Hoshino, Y."],
-    self: 3,
-    title: "Foundation-model-assisted leaf and stomatal phenotyping for cultivar classification in field-grown young blueberries",
-    journal: "The Horticulture Journal",
-    status: localize("Revised manuscript under review · Oct 2026", "修改稿在审 · 2026 年 10 月", "修正稿審査中・2026年10月"),
   },
 ] as const;
 
