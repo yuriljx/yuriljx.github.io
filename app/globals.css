@@ -653,24 +653,8 @@ h1:lang(zh-CN), h1:lang(ja) { line-height: 1.22; letter-spacing: -.02em; font-si
 .open-links a:first-child { border-color: var(--invert-bg); background: var(--invert-bg); color: var(--invert-text); }
 .open-links a:hover, .open-links a:focus-visible { border-color: var(--accent); background: var(--accent); color: #04121e; }
 
-.repro-panel { overflow: hidden; border: 1px solid var(--panel-line); background: var(--panel); color: #d8e6ed; font-family: var(--mono); }
-.repro-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--panel-line); color: var(--panel-muted); font-size: 11px; }
-.repro-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgb(255 255 255 / 18%); }
-.repro-bar span { margin-left: 8px; }
-.repro-panel pre { display: grid; gap: 7px; margin: 0; padding: clamp(18px, 2.4vw, 28px); overflow-x: auto; font-size: clamp(11px, .95vw, 13px); line-height: 1.5; white-space: pre-wrap; }
-.reveal-ready .repro-line { opacity: 0; }
-.reveal-ready .open-card.is-visible .repro-line { animation: lf-show 320ms ease forwards; }
-.open-card .repro-line:nth-child(1) { animation-delay: 300ms; }
-.open-card .repro-line:nth-child(2) { animation-delay: 650ms; }
-.open-card .repro-line:nth-child(3) { animation-delay: 1050ms; }
-.open-card .repro-line:nth-child(4) { animation-delay: 1400ms; }
-.open-card .repro-line:nth-child(5) { animation-delay: 1750ms; }
-.open-card .repro-line:nth-child(6) { animation-delay: 2050ms; }
-.repro-line b { color: #8fd2ea; font-weight: 400; }
-.repro-line.ok { color: #8dd3ae; }
-.repro-line.muted { color: var(--panel-muted); }
-.repro-badges { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 clamp(18px, 2.4vw, 28px) 20px; }
-.repro-badges span { padding: 3px 7px; border: 1px solid var(--panel-line); color: var(--panel-muted); font-size: 11px; }
+#software-rice-gs .open-image { aspect-ratio: 616 / 375; background: #282c34; }
+.open-caption { margin: 0; padding: 10px 14px; border: 1px solid var(--line); border-top: 0; color: var(--text-2); font-size: 13px; }
 
 .tools-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; margin-bottom: 18px; }
 .tools-head .sub-heading { margin: 0; }
@@ -678,12 +662,13 @@ h1:lang(zh-CN), h1:lang(ja) { line-height: 1.22; letter-spacing: -.02em; font-si
 .tool-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0; }
 .tool-card { display: flex; flex-direction: column; border: 1px solid var(--line-strong); background: var(--bg); scroll-margin-top: 90px; transition: border-color 200ms ease, transform 260ms var(--ease), box-shadow 260ms ease; }
 .tool-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow); }
-.tool-thumb { position: relative; display: block; aspect-ratio: 1.7; overflow: hidden; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: var(--surface); cursor: zoom-in; }
-.tool-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform 600ms var(--ease); }
-#tool-riceperturbnet .tool-thumb { background: #fff; }
-#tool-riceperturbnet .tool-thumb img { object-fit: contain; object-position: center; }
+.tool-thumb { position: relative; display: block; aspect-ratio: 1.7; overflow: hidden; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+.tool-thumb img { width: 100%; height: 100%; object-fit: contain; object-position: center; transition: transform 600ms var(--ease); }
+#tool-trait-explorer .tool-thumb { background: #f6f7fb; }
+#tool-genome-finder .tool-thumb { background: #fafafa; }
 .tool-card:hover .tool-thumb img { transform: scale(1.02); }
-.tool-count { position: absolute; right: 6px; top: 6px; display: inline-flex; align-items: center; padding: 3px; background: rgb(5 19 31 / 76%); color: #fff; font-family: var(--mono); font-size: 11px; }
+.tool-count { opacity: 0; transition: opacity 160ms ease; position: absolute; right: 6px; top: 6px; display: inline-flex; align-items: center; padding: 3px; background: rgb(5 19 31 / 76%); color: #fff; font-family: var(--mono); font-size: 11px; }
+.tool-thumb:is(:hover, :focus-visible) .tool-count { opacity: 1; }
 .tool-count svg { width: 12px; height: 12px; }
 .tool-copy { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 18px; }
 .tool-version { color: var(--text-3); font-family: var(--mono); font-size: var(--label-xs); }

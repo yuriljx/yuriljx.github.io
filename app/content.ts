@@ -489,13 +489,20 @@ export const openSoftware = [
     stack: [
       "Python 3.12",
       "NumPy",
+      "MIT · CC BY 4.0",
       localize("Reproducibility", "结果复现", "再現性"),
     ],
     links: [
       { label: "GitHub", href: "https://github.com/yuriljx/rice-genomic-selection-validation" },
       { label: "doi.org/10.5281/zenodo.23438608", href: "https://doi.org/10.5281/zenodo.23438608" },
     ],
-    visuals: [] as Visual[],
+    visuals: [
+      v(
+        "/software/rice-gs/prediction-results.png", 1232, 754,
+        localize("RESULTS.json shows 4,940 prediction cells, 9,240 metric rows and 41,676 reference checks", "RESULTS.json 显示 4,940 个预测单元、9,240 行指标和 41,676 次参考值核对", "RESULTS.jsonに記録された4,940セルの予測結果、9,240行の評価指標、41,676件の参照値との照合"),
+        localize("RESULTS.json · 41,676 reference checks", "RESULTS.json · 41,676 次参考值核对", "RESULTS.json・参照値との照合41,676件"),
+      ),
+    ],
   },
   {
     slug: "callustrack",
@@ -549,7 +556,11 @@ export const researchTools = [
     ],
     link: "https://github.com/yuriljx/rice-dh-record-system-showcase",
     visuals: [
-      v("/software/rice-dh/workflow.svg", 1020, 600, localize("Rice doubled haploid workflow from seed to ploidy testing", "水稻双单倍体育种从播种到倍性鉴定的流程", "播種から倍数性判定までのイネ倍加半数体育成の流れ"), localize("Tracing a rice line through anther culture", "追踪水稻品系的花药培养历程", "葯培養を経たイネ系統の履歴")),
+      v(
+        "/software/rice-dh/cultivar-registry.png", 1536, 902,
+        localize("The cultivar entry form in Rice DH Record System with the Kitaake example", "水稻双单倍体育种记录系统的品种登记表，以 Kitaake 为例", "イネ倍加半数体育成記録システムの品種登録画面に「Kitaake」を入力した例"),
+        localize("Registering a rice cultivar · Kitaake", "水稻品种登记 · Kitaake", "イネの品種登録・Kitaake"),
+      ),
     ],
   },
   {
@@ -568,7 +579,11 @@ export const researchTools = [
     ],
     link: "https://github.com/yuriljx/rice-genome-resource-finder-showcase",
     visuals: [
-      v("/software/genome/workflow.svg", 1020, 600, localize("Rice cultivar names connect to five genomic data sources and a consolidated workbook", "通过品种名关联五个基因组数据源，汇总至同一工作簿", "イネの品種名を手がかりに5つのデータベースを検索し、結果を統合する流れ"), localize("From cultivar names to genomic resources", "从品种名定位基因组资源", "品種名からゲノム情報を探す")),
+      v(
+        "/software/genome/archive-connectors.png", 636, 330,
+        localize("ENA and DDBJ search connectors enabled in Rice Genome Resource Finder", "Rice Genome Resource Finder 中启用的 ENA 与 DDBJ 检索选项", "Rice Genome Resource FinderでENAとDDBJの検索を有効にした画面"),
+        localize("Genome search settings · ENA and DDBJ", "基因组检索设置 · ENA 与 DDBJ", "ゲノム検索の設定・ENAとDDBJ"),
+      ),
     ],
   },
   {
@@ -587,7 +602,11 @@ export const researchTools = [
     ],
     link: "https://github.com/yuriljx/rice-trait-evidence-explorer-showcase",
     visuals: [
-      v("/software/trait/workflow.svg", 1020, 600, localize("Workflow for comparing rice cultivars using source-linked trait records", "依据带出处的性状记录比较水稻品种的流程", "出典付きの形質記録を用いてイネ品種を比較する流れ"), localize("Comparing traits across cultivars", "跨品种对照性状", "品種間の形質比較")),
+      v(
+        "/software/trait/variety-comparison.png", 1176, 648,
+        localize("Yumepirika and Koshihikari entered in the rice variety comparison form", "水稻品种比较界面，已输入 Yumepirika 和 Koshihikari", "イネの品種比較画面にゆめぴりかとコシヒカリを入力した例"),
+        localize("Choosing two varieties for comparison", "品种对比 · 选择两个水稻品种", "比較するイネ2品種の選択"),
+      ),
     ],
   },
   {

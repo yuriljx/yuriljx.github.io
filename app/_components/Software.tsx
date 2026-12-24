@@ -23,29 +23,7 @@ const ui = {
   showcase: localize("Explore project", "查看项目", "プロジェクトを見る"),
   images: localize("View images", "查看图片", "画像を見る"),
   figure: localize("Figure", "图", "図"),
-  results: localize("Accuracy metrics ready for comparison", "可直接比较预测准确度", "予測精度を比較"),
-  inputs: localize("Input files verified", "输入文件核对完成", "入力ファイルを確認"),
-  cells: localize("4,940 prediction cells scored", "已评估 4,940 个预测单元", "4,940セルの予測結果を評価"),
-  rows: localize("9,240 rows of metrics exported", "已导出 9,240 行指标", "評価指標を9,240行出力"),
-  datasets: localize("rice NAM · MAGIC · IRRI comparisons", "水稻 NAM · MAGIC · IRRI 比较", "イネ NAM・MAGIC・IRRI 比較"),
 };
-
-function ReproductionPanel({ locale }: { locale: Locale }) {
-  return (
-    <div className="repro-panel" aria-hidden="true">
-      <div className="repro-bar"><i /><i /><i /><span>reproduce.py</span></div>
-      <pre>
-        <span className="repro-line"><b>$</b> python reproduce.py &lt;NAM workbook&gt; &lt;IRRI zip&gt; &lt;new output dir&gt;</span>
-        <span className="repro-line muted"># {tx(ui.datasets, locale)}</span>
-        <span className="repro-line ok">✓ {tx(ui.inputs, locale)}</span>
-        <span className="repro-line ok">✓ {tx(ui.cells, locale)}</span>
-        <span className="repro-line ok">✓ {tx(ui.rows, locale)}</span>
-        <span className="repro-line muted">  {tx(ui.results, locale)}</span>
-      </pre>
-      <div className="repro-badges"><span>v1.0.0</span><span>DOI 10.5281/zenodo.23438608</span><span>MIT · CC BY 4.0</span></div>
-    </div>
-  );
-}
 
 function OpenSoftwareCard({ project, locale }: { project: (typeof openSoftware)[number]; locale: Locale }) {
   const [active, setActive] = useState(0);
@@ -55,34 +33,32 @@ function OpenSoftwareCard({ project, locale }: { project: (typeof openSoftware)[
   return (
     <article className="open-card" id={project.slug === "callustrack" ? "tool-callustrack" : `software-${project.slug}`} data-reveal>
       <div className="open-media">
-        {project.visuals.length ? (
-          <>
-            <button
-              type="button"
-              className="open-image"
-              onClick={() => openLightbox({ title: project.title, items: project.visuals, index: active })}
-              aria-label={`${tx(ui.images, locale)}: ${project.title}`}
-            >
-              <img src={visual.src} alt={tx(visual.alt, locale)} width={visual.width} height={visual.height} loading="lazy" decoding="async" key={visual.src} />
-              <span className="mosaic-expand" aria-hidden="true"><Expand /></span>
-            </button>
-            <div className="open-selector">
-              {project.visuals.map((item, i) => (
-                <button
-                  type="button"
-                  key={item.src}
-                  className={i === active ? "active" : ""}
-                  aria-pressed={i === active}
-                  onClick={() => setActive(i)}
-                >
-                  <span>{tx(ui.figure, locale)} {i + 1}</span>
-                  <small>{tx(item.caption, locale)}</small>
-                </button>
-              ))}
-            </div>
-          </>
+        <button
+          type="button"
+          className="open-image"
+          onClick={() => openLightbox({ title: project.title, items: project.visuals, index: active })}
+          aria-label={`${tx(ui.images, locale)}: ${project.title}`}
+        >
+          <img src={visual.src} alt={tx(visual.alt, locale)} width={visual.width} height={visual.height} loading="lazy" decoding="async" key={visual.src} />
+          <span className="mosaic-expand" aria-hidden="true"><Expand /></span>
+        </button>
+        {project.visuals.length === 1 ? (
+          <p className="open-caption">{tx(visual.caption, locale)}</p>
         ) : (
-          <ReproductionPanel locale={locale} />
+          <div className="open-selector">
+            {project.visuals.map((item, i) => (
+              <button
+                type="button"
+                key={item.src}
+                className={i === active ? "active" : ""}
+                aria-pressed={i === active}
+                onClick={() => setActive(i)}
+              >
+                <span>{tx(ui.figure, locale)} {i + 1}</span>
+                <small>{tx(item.caption, locale)}</small>
+              </button>
+            ))}
+          </div>
         )}
       </div>
       <div className="open-copy">

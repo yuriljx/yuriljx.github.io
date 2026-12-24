@@ -63,6 +63,10 @@ test("exports the CV-aligned academic portfolio", async () => {
   assert.match(html, /Grape_Length/);
   assert.match(html, /Callus segmentation and review/);
   assert.match(html, /Original callus photograph/);
+  assert.match(html, /RESULTS\.json · 41,676 reference checks/);
+  assert.match(html, /Yumepirika and Koshihikari/);
+  assert.match(html, /ENA and DDBJ search connectors/);
+  assert.match(html, /cultivar entry form in Rice DH Record System/);
   assert.match(html, /I built CallusTrack/);
   assert.match(html, /Rice genomic prediction toolkit/);
   assert.match(html, /10\.5281\/zenodo\.23438608/);
@@ -131,13 +135,14 @@ test("emits canonical social metadata and ships required assets", async () => {
     "../out/research/grape-field.webp",
     "../out/research/haskap-field.webp",
     "../out/research/haskap-fruit.webp",
+    "../out/software/rice-gs/prediction-results.png",
     "../out/software/grape/growth-curve.webp",
     "../out/software/grape/detection-results.webp",
     "../out/software/grape/mature-stage.webp",
-    "../out/software/rice-dh/workflow.svg",
+    "../out/software/rice-dh/cultivar-registry.png",
     "../out/software/callustrack/annotation-workspace.webp",
-    "../out/software/genome/workflow.svg",
-    "../out/software/trait/workflow.svg",
+    "../out/software/genome/archive-connectors.png",
+    "../out/software/trait/variety-comparison.png",
     "../out/software/riceperturb/pca-qc-public-data.webp",
     "../out/publications/yolo-apple-framework.webp",
     "../out/publications/ice-nuclei-microscopy.webp",
