@@ -8,17 +8,16 @@ import { tx } from "./hooks";
 const ui = {
   title: localize("Talks & teaching", "报告与教学", "発表・教育"),
   intro: localize(
-    "Teaching in English and Japanese, connecting research questions, hands-on practice and open teaching materials.",
-    "英语与日语授课，连接研究问题、动手实践与公开教材。",
-    "英語と日本語で、研究の問い、実践、公開教材をつなぐ教育。",
+    "I teach image analysis in English and deep learning for agriculture in Japanese. My open courses give students videos, code and exercises they can use in their own projects.",
+    "我用英语讲授图像分析，用日语讲解深度学习在农业中的应用。学生可以用公开的课程视频、代码和练习，把方法带到自己的课题中。",
+    "画像解析を英語で、農業における深層学習を日本語で教えています。公開した動画、コード、演習教材は学生が自身の研究に活用できます。",
   ),
   courses: localize("Courses & open teaching materials", "课程与公开教材", "講座・公開教材"),
-  imageSeriesMeta: localize("English · 3 sessions", "英语 · 全3回", "英語・全3回"),
-  maffMeta: localize("Japanese · 3 lecture videos", "日语 · 3部讲义视频", "日本語・講義動画3本"),
+  imageSeriesMeta: localize("English · 3 sessions", "英语 · 3 讲", "英語・全3回"),
+  maffMeta: localize("Japanese · 3 lecture videos", "日语 · 3 部课程视频", "日本語・講義動画3本"),
   invited: localize("Invited talk", "受邀报告", "招待講演"),
-  watchLecture: localize("Watch lecture video", "观看讲义视频", "講義動画を見る"),
+  watchLecture: localize("Watch lecture", "观看课程", "講義動画を見る"),
   watch: localize("Watch on YouTube", "在 YouTube 观看", "YouTubeで見る"),
-  videoInJapanese: localize("Video in Japanese", "日语视频", "日本語の動画"),
   selected: localize("Selected presentations", "代表性报告", "主な発表"),
   earlierShow: localize("Show earlier presentations", "查看更早的报告", "それ以前の発表を見る"),
   earlierHide: localize("Hide earlier presentations", "收起更早的报告", "それ以前の発表を閉じる"),
@@ -174,7 +173,7 @@ export default function Teaching({ locale }: { locale: Locale }) {
                   language={locale === "en" ? "en" : "ja"}
                   motif={video.motif}
                   index={video.index}
-                  meta={<>{tx(video.topic, locale)}{locale === "en" && <> · [{tx(ui.videoInJapanese, locale)}]</>}</>}
+                  meta={tx(video.topic, locale)}
                   watch={tx(ui.watch, locale)}
                 />
               </li>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="600" viewBox="0 0 1020 600">
+  <title>One search across five databases</title>
+  <style>
+    text { font: 500 34px Arial, sans-serif; fill: #163336; text-anchor: middle }
+    .eyebrow { font: bold 24px 'Courier New', monospace; letter-spacing: 3px; fill: #2e608b; text-anchor: start }
+    .heading { font: 54px Georgia, serif; text-anchor: start }
+    .code { font: bold 26px 'Courier New', monospace; fill: #2e608b }
+    .note { font-size: 28px; fill: #375455 }
+    .wire { fill: none; stroke: #2e608b; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round }
+    .node { fill: white; stroke: #2e608b; stroke-width: 2 }
+    .white { fill: white }
+  </style>
+  <rect width="1020" height="600" fill="#edf3f8"/>
+  <text class="eyebrow" x="58" y="79">02  /  GENOME RESOURCE FINDER</text>
+  <text class="heading" x="56" y="154">One search across five databases</text>
+  <path d="M58 196 H962" stroke="#2e608b" opacity=".32" stroke-width="2"/>
+  <path class="wire" d="M260 387 H370 M650 387 H760 M370 253 H344 Q306 253 306 294 V480 Q306 521 344 521 H370 M370 320 H306 M370 454 H306 M650 253 H676 Q714 253 714 294 V480 Q714 521 676 521 H650 M650 320 H714 M650 454 H714 M739 373 l15 14 -15 14"/>
+  <rect class="node" x="366" y="225" width="288" height="56" rx="9"/><text x="510" y="264" style="font-size:31px">Assembly</text>
+  <rect class="node" x="366" y="292" width="288" height="56" rx="9"/><text x="510" y="331" style="font-size:31px">SRA</text>
+  <rect class="node" x="366" y="359" width="288" height="56" rx="9"/><text x="510" y="398" style="font-size:31px">BioSample</text>
+  <rect class="node" x="366" y="426" width="288" height="56" rx="9"/><text x="510" y="465" style="font-size:31px">ENA</text>
+  <rect class="node" x="366" y="493" width="288" height="56" rx="9"/><text x="510" y="532" style="font-size:31px">DDBJ</text>
+  <rect x="52" y="318" width="211" height="138" rx="14" fill="#2e608b"/><text class="white" x="157" y="376">Cultivar</text><text class="white" x="157" y="420">+ aliases</text>
+  <rect x="758" y="318" width="211" height="138" rx="14" fill="#2e608b"/><text class="white" x="864" y="376">Merged</text><text class="white" x="864" y="420">records</text>
+</svg>

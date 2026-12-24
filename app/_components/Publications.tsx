@@ -19,9 +19,9 @@ type Filter = "all" | "first" | PublicationTopic;
 const ui = {
   title: localize("Publications", "论文发表", "論文"),
   intro: localize(
-    "Eight published peer-reviewed journal articles, four as first author. Author order as published; my name is highlighted.",
-    "已发表同行评审期刊论文 8 篇，其中第一作者 4 篇。作者顺序依正式出版记录，本人姓名以高亮标出。",
-    "掲載済み査読付き原著論文8報（うち筆頭著者4報）。著者順は出版時のとおりで、本人を強調表示しています。",
+    "My four first-author articles span two problems in fruit breeding. Three link ploidy to haskap traits, and one measures grape growth from vineyard photographs.",
+    "我的四篇第一作者论文聚焦果树育种中的两个问题。三篇系统解析蓝靛果倍性与性状的联系，一篇用田间照片量化葡萄果粒生长。",
+    "筆頭著者論文4報のうち、3報でハスカップの倍数性と形質の関係を明らかにし、1報で圃場写真からブドウ果粒の生長を定量化しました。",
   ),
   all: localize("All", "全部", "すべて"),
   first: localize("First author", "第一作者", "筆頭著者"),
@@ -33,7 +33,7 @@ const ui = {
   copied: localize("Copied", "已复制", "コピーしました"),
   code: localize("Code", "代码", "コード"),
   accepted: localize("Accepted for publication", "已接收待发表", "掲載決定"),
-  review: localize("Preprint / Submitted & under review", "预印本 / 已投稿与在审稿件", "プレプリント・投稿中・審査中"),
+  review: localize("Preprints and manuscripts under review", "预印本与在审稿件", "プレプリント・査読中の論文"),
   scholar: localize("Full record on Google Scholar", "在 Google Scholar 查看完整记录", "Google Scholar で全記録を見る"),
   orcid: localize("ORCID record", "ORCID 记录", "ORCID 記録"),
 };

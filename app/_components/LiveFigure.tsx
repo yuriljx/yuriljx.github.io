@@ -11,9 +11,9 @@ const panels = [
     id: "growth",
     tab: localize("Field growth", "田间生长", "圃場の成長"),
     caption: localize(
-      "Berry diameters detected in ordinary field photographs, then fitted with a double-sigmoid growth curve. Validation: detection mAP50; calipers on 89 detached berries.",
-      "从普通田间照片中检测果粒直径，再拟合双 S 型生长曲线。验证：检测 mAP50；89 个离体果与卡尺对比。",
-      "普通の圃場写真から果粒径を検出し、二重シグモイド成長曲線を当てはめます。検証：検出 mAP50、離脱果 89 個でのノギス比較。",
+      "I measured berry diameter from field photos and traced growth through the season. The mean absolute error was 0.8 mm against caliper measurements of 89 berries.",
+      "我用田间照片追踪果径的季节变化。与 89 颗葡萄的卡尺实测值相比，平均绝对误差为 0.8 毫米。",
+      "圃場写真から果粒径の推移を追跡しました。89粒のノギス実測値に対する平均絶対誤差は0.8 mmでした。",
     ),
     facts: ["mAP50 0.931", "R² 0.97", "MAE 0.8 mm"],
     href: "#research-field",
@@ -22,22 +22,22 @@ const panels = [
     id: "ploidy",
     tab: localize("Ploidy", "倍性", "倍数性"),
     caption: localize(
-      "Ploidy measured by flow cytometry, then linked to morphology, reproduction and fruit chemistry.",
-      "以流式细胞术测定倍性，再与形态、繁殖和果实化学组成相关联。",
-      "フローサイトメトリーで倍数性を判定し、形態・繁殖・果実成分と結び付けます。",
+      "I combined flow cytometry and chemical analysis to link ploidy to fruit composition and reproductive traits in haskap.",
+      "我结合流式细胞术与化学分析，揭示蓝靛果倍性与果实成分、繁殖性状的联系。",
+      "フローサイトメトリーと化学分析を組み合わせ、ハスカップの倍数性と果実成分、繁殖特性との関係を明らかにしました。",
     ),
-    facts: ["FCM", "GC–MS", "3 papers"],
+    facts: ["FCM", "GC–MS", localize("3 papers", "3 篇论文", "論文3報")],
     href: "#research-ploidy",
   },
   {
     id: "callus",
     tab: localize("Callus", "愈伤组织", "カルス"),
     caption: localize(
-      "Current project: follow each callus through time and test whether early frames can call which ones will form green shoots.",
-      "当前项目：逐个追踪愈伤组织的时间序列，检验能否用早期图像判断哪些会长出绿色苗。",
-      "現在の課題：カルスを個別に時系列で追跡し、初期画像から緑色シュートを形成する個体を判定できるかを検証します。",
+      "I built CallusTrack to trace individual rice calli across dates and study the earliest signs of green shoot formation.",
+      "我开发了 CallusTrack，跨日期追踪每块水稻愈伤组织，研究绿苗分化的早期信号。",
+      "開発したCallusTrackでイネのカルスを一つずつ追跡し、緑色シュート形成の初期兆候を調べています。",
     ),
-    facts: ["Time series", "Non-destructive", "In progress"],
+    facts: [localize("Time series", "时序图像", "時系列画像"), localize("Segmentation", "图像分割", "領域分割"), localize("Tracking", "个体追踪", "個体追跡")],
     href: "#research-rice",
   },
 ] as const;
@@ -45,8 +45,8 @@ const panels = [
 type PanelId = (typeof panels)[number]["id"];
 
 const label = {
-  figure: localize("FIG. 0 — WHAT I MEASURE", "图 0 — 我测量什么", "図0 — 何を測るか"),
-  schematic: localize("Schematic illustration", "示意图", "模式図"),
+  figure: localize("RESEARCH HIGHLIGHTS", "研究亮点", "研究ハイライト"),
+  schematic: localize("Method diagram", "方法示意图", "手法の模式図"),
   more: localize("Read more", "了解更多", "詳しく見る"),
   pick: localize("Choose a figure", "选择图示", "図を選択"),
   days: localize("Days", "天数", "日数"),
@@ -57,7 +57,7 @@ const label = {
   reproduction: localize("Reproduction", "繁殖", "繁殖"),
   chemistry: localize("Fruit chemistry", "果实化学", "果実成分"),
   quality: localize("Integrated quality", "综合品质", "総合品質"),
-  review: localize("CallusTrack · Review", "CallusTrack · 复核", "CallusTrack・確認"),
+  review: localize("CallusTrack · Segmentation", "CallusTrack · 愈伤组织分割", "CallusTrack・領域分割"),
   expand: localize("Enlarge the CallusTrack screenshot", "放大 CallusTrack 截图", "CallusTrackの画面を拡大"),
 };
 
@@ -275,7 +275,7 @@ export default function LiveFigure({ locale }: { locale: Locale }) {
       <div className="lf-foot">
         <p>{tx(panel.caption, locale)}</p>
         <div className="lf-facts">
-          {panel.facts.map((fact) => <span key={fact}>{fact}</span>)}
+          {panel.facts.map((fact) => <span key={typeof fact === "string" ? fact : fact.en}>{typeof fact === "string" ? fact : tx(fact, locale)}</span>)}
           <a href={panel.href}>{tx(label.more, locale)} →</a>
         </div>
       </div>

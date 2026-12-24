@@ -89,7 +89,7 @@ test("keeps the hero figure full-width above two gallery tiles on phones", async
 
   assert.match(figureSource, /role="tablist"/);
   assert.match(figureSource, /useReducedMotion\(\)/);
-  assert.match(figureSource, /Schematic illustration/);
+  assert.match(figureSource, /Method diagram/);
   assert.match(styles, /\.hero-stats \{[\s\S]*?grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/);
   assert.match(styles, /@media \(max-width: 640px\)[\s\S]*?\.live-figure \{ grid-column: 1 \/ 3; grid-row: 1; \}/);
   assert.match(styles, /@media \(max-width: 640px\)[\s\S]*?\.gallery-lab \{ grid-column: 1; grid-row: 2; aspect-ratio: 1; \}/);

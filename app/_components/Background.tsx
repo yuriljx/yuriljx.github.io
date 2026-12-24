@@ -23,18 +23,18 @@ import { tx, useInViewOnce } from "./hooks";
 const ui = {
   title: localize("Background", "经历", "経歴"),
   intro: localize(
-    "Chemistry, a testing laboratory and plant breeding — the same habit of validating measurements, carried across three fields.",
-    "化学、检测实验室、植物育种——把“先验证测量，再下结论”的习惯带进三个领域。",
-    "化学、検査ラボ、植物育種。測定を検証してから結論を出すという習慣を、3つの分野で貫いてきました。",
+    "I co-founded a testing laboratory and led the rollout of testing for about 1,480 parameters. Today I bring that experience in measurement and quality control to plant breeding at Hokkaido University.",
+    "我联合创办检测实验室，牵头建立覆盖约 1,480 项检测参数的技术体系。如今，我把这套测量与质量控制经验用于北海道大学的植物育种研究。",
+    "試験所を共同で立ち上げ、約1,480項目の検査体制を整えました。現在は計測と品質管理の経験を北海道大学の植物育種研究に生かしています。",
   ),
   path: localize("Path", "路径", "歩み"),
   now: localize("now", "现在", "現在"),
   appointments: localize("Academic appointments", "学术任职", "職歴（研究）"),
   education: localize("Education", "教育背景", "学歴"),
-  industry: localize("Professional experience outside academia", "产业与实验室经历", "研究機関外での職歴"),
-  grantsReview: localize("Grant proposals under review (as PI)", "在审基金申请（主持人）", "審査中の研究費申請（研究代表者）"),
+  industry: localize("Laboratory leadership and industry experience", "实验室管理与产业经历", "試験所の運営と企業での経験"),
+  grantsReview: localize("Principal investigator · Proposals under review", "项目负责人 · 在审基金申请", "研究代表者として申請中の研究費"),
   grantsReceived: localize("Fellowships and research support received", "奖学金与研究资助", "フェローシップ・研究支援"),
-  service: localize("Service and other", "学术服务与其他", "学術貢献ほか"),
+  service: localize("Academic service and languages", "学术服务与语言能力", "学術活動・語学"),
   patents: localize("Patents", "专利", "特許"),
   patentSummary: localize(
     "Four granted Chinese utility models and one published invention patent application (2014–2021), including a device for rapid histamine detection in food.",
@@ -49,7 +49,7 @@ const ui = {
   showPatents: localize("Show patent records", "查看专利记录", "特許の一覧を見る"),
   hidePatents: localize("Hide patent records", "收起专利记录", "特許の一覧を閉じる"),
   print: localize("Print or save as PDF", "打印或保存为 PDF", "印刷・PDFで保存"),
-  requestCv: localize("Full CV available upon request.", "如需完整简历，欢迎来信索取。", "詳しい履歴書をご希望の方は、メールでご連絡ください。"),
+  requestCv: localize("Request my CV by email", "邮件索取简历", "メールで履歴書を依頼する"),
 };
 
 const tracks: Track[] = ["chemistry", "industry", "plant"];

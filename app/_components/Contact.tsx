@@ -8,9 +8,9 @@ import { tx } from "./hooks";
 const ui = {
   eyebrow: localize("CONTACT", "联系", "連絡先"),
   title: localize(
-    "Open to collaboration on phenotyping methods, tissue-culture breeding and reproducible research software.",
-    "欢迎在表型方法、组织培养育种与可复现研究软件方面开展合作。",
-    "表現型評価手法、組織培養を用いた育種、再現可能な研究ソフトウェアに関する共同研究を歓迎します。",
+    "Let’s build new ways to measure crop growth, improve tissue culture and share research software.",
+    "欢迎与我合作开发作物生长测量方法、改进组织培养技术，共同打造开放的科研软件。",
+    "作物の生長計測、組織培養技術の改良、研究用ソフトウェアの共同開発について、ぜひご連絡ください。",
   ),
   languages: localize("Correspondence in English, Chinese or Japanese.", "可使用英语、中文或日语联系。", "英語・中国語・日本語で対応できます。"),
   copy: localize("Copy email address", "复制邮箱地址", "メールアドレスをコピー"),

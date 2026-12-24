@@ -9,24 +9,24 @@ import { tx } from "./hooks";
 const ui = {
   title: localize("Software", "研究软件", "ソフトウェア"),
   intro: localize(
-    "Open software includes the grape-growth code, the rice genomic-prediction reproduction package and CallusTrack v0.7.0. The CallusTrack screenshot shows the research build with labels translated into English.",
-    "开放软件包括葡萄生长代码、水稻基因组预测结果复算软件包和 CallusTrack v0.7.0。CallusTrack 截图取自研究版，界面文字已译成英文。",
-    "公開ソフトウェアとしてブドウ成長解析コード、イネのゲノム予測結果再計算パッケージ、CallusTrack v0.7.0を紹介します。CallusTrackの画面は研究版のもので、表示を英訳しています。",
+    "I release the tools I build for my research. Use them to measure grape growth, compare genomic predictions and track rice calli across images.",
+    "我把研究中开发的工具开放给同行，用它们测量葡萄生长、比较基因组预测结果，或连续追踪水稻愈伤组织。",
+    "研究で開発したソフトウェアを公開しています。ブドウの生長計測、ゲノム予測の比較、イネカルスの時系列追跡に使えます。",
   ),
   open: localize("Open software", "开放软件", "公開ソフトウェア"),
-  tools: localize("Research tools in development", "开发中的研究工具", "開発中の研究ツール"),
+  tools: localize("Rice research tools", "水稻研究工具", "イネ研究ツール"),
   toolsNote: localize(
-    "Showcase repositories present synthetic illustrations only — no experimental data.",
-    "展示仓库仅包含合成示意图，不含实验数据。",
-    "ショーケースのリポジトリは合成図のみで、実験データは含みません。",
+    "Four tools connect breeding records, genome searches, cultivar comparisons and sample analysis.",
+    "四款工具覆盖育种记录、基因组资源检索、品种性状比较和样本分析。",
+    "育種記録の管理、ゲノム情報の検索、品種間の形質比較、試料の解析に取り組む4つのツールです。",
   ),
-  showcase: localize("Showcase", "展示仓库", "ショーケース"),
+  showcase: localize("Explore project", "查看项目", "プロジェクトを見る"),
   images: localize("View images", "查看图片", "画像を見る"),
   figure: localize("Figure", "图", "図"),
-  noDownloads: localize("no downloads · no model fitting · no tuning", "不下载 · 不拟合 · 不调参", "ダウンロード・推定・調整なし"),
-  inputs: localize("inputs checked before scoring", "评分前检查输入", "採点前に入力を検査"),
-  cells: localize("4,940 frozen prediction cells scored", "已评分 4,940 个冻结预测单元", "保存済み予測 4,940 セルを採点"),
-  rows: localize("9,240 metric rows written", "已写出 9,240 行指标", "指標 9,240 行を出力"),
+  results: localize("Accuracy metrics ready for comparison", "可直接比较预测准确度", "予測精度を比較"),
+  inputs: localize("Input files verified", "输入文件核对完成", "入力ファイルを確認"),
+  cells: localize("4,940 prediction cells scored", "已评估 4,940 个预测单元", "4,940セルの予測結果を評価"),
+  rows: localize("9,240 rows of metrics exported", "已导出 9,240 行指标", "評価指標を9,240行出力"),
   datasets: localize("rice NAM · MAGIC · IRRI comparisons", "水稻 NAM · MAGIC · IRRI 比较", "イネ NAM・MAGIC・IRRI 比較"),
 };
 
@@ -40,7 +40,7 @@ function ReproductionPanel({ locale }: { locale: Locale }) {
         <span className="repro-line ok">✓ {tx(ui.inputs, locale)}</span>
         <span className="repro-line ok">✓ {tx(ui.cells, locale)}</span>
         <span className="repro-line ok">✓ {tx(ui.rows, locale)}</span>
-        <span className="repro-line muted">  {tx(ui.noDownloads, locale)}</span>
+        <span className="repro-line muted">  {tx(ui.results, locale)}</span>
       </pre>
       <div className="repro-badges"><span>v1.0.0</span><span>DOI 10.5281/zenodo.23438608</span><span>MIT · CC BY 4.0</span></div>
     </div>
@@ -90,7 +90,7 @@ function OpenSoftwareCard({ project, locale }: { project: (typeof openSoftware)[
         <h4>{project.title}</h4>
         <p>{tx(project.summary, locale)}</p>
         <ul>{project.points.map((point) => <li key={point.en}>{tx(point, locale)}</li>)}</ul>
-        <div className="tag-row">{project.stack.map((item) => <small key={item}>{item}</small>)}</div>
+        <div className="tag-row">{project.stack.map((item) => <small key={typeof item === "string" ? item : item.en}>{typeof item === "string" ? item : tx(item, locale)}</small>)}</div>
         <div className="open-links">
           {project.links.map((link) => (
             <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
@@ -132,13 +132,13 @@ export default function Software({ locale }: { locale: Locale }) {
               aria-label={`${tx(ui.images, locale)}: ${tool.title}`}
             >
               <img src={tool.visuals[0].src} alt={tx(tool.visuals[0].alt, locale)} width={tool.visuals[0].width} height={tool.visuals[0].height} loading="lazy" decoding="async" />
-              <span className="tool-count"><Expand /> {tool.visuals.length}</span>
+              <span className="tool-count"><Expand /></span>
             </button>
             <div className="tool-copy">
               <span className="tool-version">{tool.version}</span>
               <h4>{tool.title}</h4>
               <p>{tx(tool.summary, locale)}</p>
-              <div className="tag-row">{tool.features.map((feature) => <small key={feature}>{feature}</small>)}</div>
+              <div className="tag-row">{tool.features.map((feature) => <small key={feature.en}>{tx(feature, locale)}</small>)}</div>
               <a className="tool-link" href={tool.link} target="_blank" rel="noreferrer">{tx(ui.showcase, locale)} <ArrowOut /></a>
             </div>
           </li>

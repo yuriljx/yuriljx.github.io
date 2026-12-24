@@ -59,7 +59,7 @@ export function LightboxProvider({ locale, children }: { locale: Locale; childre
           <div className="lightbox-frame">
             <div className="lightbox-top">
               <strong>{gallery.title}</strong>
-              <span>{gallery.index + 1} / {gallery.items.length}</span>
+              {gallery.items.length > 1 && <span>{gallery.index + 1} / {gallery.items.length}</span>}
               <button type="button" onClick={close} aria-label={tx(ui.close, locale)}><Close /></button>
             </div>
             <figure>

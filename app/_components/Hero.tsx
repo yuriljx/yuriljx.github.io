@@ -10,14 +10,14 @@ import { prefersReducedMotion, tx } from "./hooks";
 const ui = {
   eyebrow: localize("PLANT BREEDING × NON-DESTRUCTIVE PHENOTYPING", "植物育种 × 无损表型", "植物育種 × 非破壊表現型評価"),
   title: {
-    en: ["Evaluating breeding materials", "earlier and more objectively."],
-    zh: ["让育种材料", "更早、更客观地被评价。"],
-    ja: ["育種材料を、", "より早く、より客観的に評価する。"],
+    en: ["Measuring crop growth.", "Guiding early selection."],
+    zh: ["量化作物生长，", "更早筛选优良材料。"],
+    ja: ["作物の生長を測り、", "早期選抜に生かす。"],
   } satisfies Record<Locale, [string, string]>,
   lede: localize(
-    "I develop non-destructive phenotyping — image analysis, time-series modelling and chemical profiling — from polyploid fruit quality to the regeneration potential of rice anther-culture callus, and release the methods as open, reproducible software.",
-    "我以图像分析、时间序列建模与化学成分分析发展无损表型技术，研究对象从多倍体果实品质延伸到水稻花药培养愈伤组织的再生潜力，并以开放、可复现的软件发布方法。",
-    "画像解析・時系列モデリング・化学成分分析による非破壊表現型評価を、倍数体果実の品質からイネ葯培養カルスの再分化能まで展開し、手法はオープンで再現可能なソフトウェアとして公開しています。",
+    "I turn field photographs into grape growth curves and link chromosome number to fruit quality in haskap. I built CallusTrack to follow individual rice calli as they grow.",
+    "我从田间照片中提取葡萄生长曲线，揭示蓝靛果倍性与果实品质的联系，并开发 CallusTrack，逐个追踪水稻愈伤组织的生长。",
+    "圃場写真からブドウの生長曲線を描き、ハスカップの倍数性と果実品質の関係を明らかにしました。イネでは、開発したCallusTrackでカルス一つひとつの生長を追っています。",
   ),
   research: localize("Explore research", "浏览研究", "研究を見る"),
   publications: localize("Publications", "论文", "論文"),

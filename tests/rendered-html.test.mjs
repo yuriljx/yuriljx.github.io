@@ -21,14 +21,14 @@ test("exports the CV-aligned academic portfolio", async () => {
 
   // Hero and key numbers.
   assert.match(html, /class="hero-title-word/);
-  assert.match(html, /<dd><span[^>]*>8<\/span><\/dd><dt>Published peer-reviewed journal articles<\/dt>/);
+  assert.match(html, /<dd><span[^>]*>8<\/span><\/dd><dt>Peer-reviewed articles published<\/dt>/);
   assert.match(html, /First-author articles/);
-  assert.match(html, /<dd><span[^>]*>2<\/span><\/dd><dt>Preprints and manuscripts in review<\/dt>/);
-  assert.match(html, /13 reports on 12 manuscripts across 6 journals in 2026 \(all 13 verified on Web of Science\)/);
+  assert.match(html, /<dd><span[^>]*>2<\/span><\/dd><dt>Additional articles accepted<\/dt>/);
+  assert.match(html, /In 2026, I delivered 13 peer reviews of 12 manuscripts for six journals\. Web of Science verified all 13 reports/);
   assert.match(html, /Smart Agricultural Technology, and The Horticulture Journal/);
   assert.match(html, /Japanese Society of Breeding/);
   assert.match(html, /href="mailto:yuriljx@gmail\.com"/);
-  assert.match(html, /PI grant proposals under review/);
+  assert.match(html, /<dd><span[^>]*>3<\/span><\/dd><dt>Open software projects<\/dt>/);
   assert.match(html, /class="live-figure"/);
   assert.match(html, /role="tablist"/);
   assert.equal((html.match(/class="hero-gallery /g) ?? []).length, 2);
@@ -50,10 +50,10 @@ test("exports the CV-aligned academic portfolio", async () => {
   assert.equal((html.match(/class="publication-item is-first"/g) ?? []).length, 4);
   assert.match(html, /doi\.org\/10\.2503\/hortj\.SZD-110/);
   assert.match(html, /95\(3\), 378–388/);
-  assert.match(html, /Accepted for publication<small>2<\/small>.*Plant, Cell &amp; Environment<\/i><span class="ms-status">Accepted · Dec 2026<\/span>.*Preprint \/ Submitted &amp; under review<small>2<\/small>/s);
+  assert.match(html, /Accepted for publication<small>2<\/small>.*Plant, Cell &amp; Environment<\/i><span class="ms-status">Accepted · Dec 2026<\/span>.*Preprints and manuscripts under review<small>2<\/small>/s);
   assert.doesNotMatch(html, /Plant, Cell &amp; Environment<\/i><span class="ms-status">Revised manuscript under review/);
-  assert.match(html, /field-grown young blueberries.*The Horticulture Journal<\/i><span class="ms-status">Accepted · Dec 2026<\/span>.*Preprint \/ Submitted &amp; under review/s);
-  assert.match(html, /Preprint \/ Submitted &amp; under review.*<i>Plant Phenomics<\/i><span class="ms-status">Revised manuscript under review · Nov 2026<\/span>/s);
+  assert.match(html, /field-grown young blueberries.*The Horticulture Journal<\/i><span class="ms-status">Accepted · Dec 2026<\/span>.*Preprints and manuscripts under review/s);
+  assert.match(html, /Preprints and manuscripts under review.*<i>Plant Phenomics<\/i><span class="ms-status">Revised manuscript under review · Nov 2026<\/span>/s);
   assert.match(html, /Phenotyping part of the target family improves within-family genomic prediction in rice nested association mapping families/);
   assert.match(html, /<i>Research Square<\/i><span class="ms-status">Preprint · Oct 2026 · sole author/);
   assert.doesNotMatch(html, /Theoretical and Applied Genetics/);
@@ -61,7 +61,10 @@ test("exports the CV-aligned academic portfolio", async () => {
 
   // Software: three open packages, four showcase tools, STRIDE-DH retired.
   assert.match(html, /Grape_Length/);
-  assert.match(html, /Rice genomic selection: frozen-prediction reproduction/);
+  assert.match(html, /Callus segmentation and review/);
+  assert.match(html, /Original callus photograph/);
+  assert.match(html, /I built CallusTrack/);
+  assert.match(html, /Rice genomic prediction toolkit/);
   assert.match(html, /10\.5281\/zenodo\.23438608/);
   assert.match(html, /https:\/\/github\.com\/yuriljx\/rice-genomic-selection-validation/);
   assert.equal((html.match(/class="open-card"/g) ?? []).length, 3);
@@ -83,15 +86,15 @@ test("exports the CV-aligned academic portfolio", async () => {
   assert.equal((html.match(/class="video-card\b/g) ?? []).length, 6);
   assert.match(html, /youtube\.com\/playlist\?list=PLSVeszjLI4ZQ/);
   assert.match(html, /doi\.org\/10\.5281\/zenodo\.24011041/);
-  assert.match(html, /Independently organized and taught a three-session online series/);
-  assert.match(html, /Independently planned, scripted, produced and edited three Japanese-language/);
-  assert.match(html, /Research advice and support, Hoshino Laboratory/);
+  assert.match(html, /I designed and taught three online classes in English/);
+  assert.match(html, /I wrote, produced and edited three Japanese video lectures/);
+  assert.match(html, /Graduate mentoring at Hoshino Laboratory/);
   assert.match(html, /Graduate teaching assistant, University of Denver/);
   assert.match(html, /Show earlier presentations/);
   assert.doesNotMatch(html, /Science and Engineering Fair/);
 
   // Background, patents, language and theme controls.
-  assert.match(html, /href="mailto:jixiao\.li@elms\.hokudai\.ac\.jp">Full CV available upon request\.<\/a>/);
+  assert.match(html, /href="mailto:jixiao\.li@elms\.hokudai\.ac\.jp">Request my CV by email<\/a>/);
   assert.doesNotMatch(html, /CV_Jixiao_Li\.pdf/i);
   assert.match(html, /Hebei Tongbiao Testing Technology/);
   assert.match(html, /1,480/);
@@ -131,11 +134,11 @@ test("emits canonical social metadata and ships required assets", async () => {
     "../out/software/grape/growth-curve.webp",
     "../out/software/grape/detection-results.webp",
     "../out/software/grape/mature-stage.webp",
-    "../out/software/rice-dh/workflow-overview.webp",
+    "../out/software/rice-dh/workflow.svg",
     "../out/software/callustrack/annotation-workspace.webp",
-    "../out/software/genome/interface-overview.webp",
-    "../out/software/trait/evidence-overview.webp",
-    "../out/software/riceperturb/architecture-overview.webp",
+    "../out/software/genome/workflow.svg",
+    "../out/software/trait/workflow.svg",
+    "../out/software/riceperturb/pca-qc-public-data.webp",
     "../out/publications/yolo-apple-framework.webp",
     "../out/publications/ice-nuclei-microscopy.webp",
   ];

@@ -4,7 +4,7 @@ import "./globals.css";
 
 const title = "Jixiao Li, PhD | Plant Breeding & Non-destructive Phenotyping";
 const description =
-  "Jixiao Li (李继潇) — postdoctoral researcher at the Experimental Farm, Field Science Center for Northern Biosphere, Hokkaido University. Non-destructive phenotyping, rice anther culture, ploidy and fruit quality, and open research software.";
+  "Jixiao Li (李继潇) develops open software for plant breeding at Hokkaido University, from measuring grape growth in field photos to tracking rice calli with CallusTrack.";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://yuriljx.github.io";
 
 export const metadata: Metadata = {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   openGraph: {
     title,
-    description: "Evaluating breeding materials earlier and more objectively — image analysis, time-series modelling and chemical profiling.",
+    description: "Plant breeding at Hokkaido University. Explore Jixiao Li’s work on grape growth, haskap fruit quality and rice regeneration.",
     type: "profile",
     url: "/",
     siteName: "Jixiao Li",

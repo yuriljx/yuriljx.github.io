@@ -9,14 +9,14 @@ const ui = {
   latest: localize("Latest", "近况", "最新情報"),
   research: localize("Research", "研究", "研究"),
   intro: localize(
-    "Three lines of work, one method question. Each line pairs an experimental system with a measurement that can be taken earlier or without destroying the material.",
-    "三条研究线，一个方法问题：每条线都把一个实验体系与一种可以更早、或不破坏材料就能获得的测量结合起来。",
-    "3つの研究ラインに共通するのは一つの方法論的な問いです。各ラインは、実験系と「より早く、あるいは材料を壊さずに得られる測定」とを組み合わせています。",
+    "I combine computer vision, chemical analysis and genomics to measure growth, explain differences in fruit quality and guide breeding decisions.",
+    "我结合计算机视觉、化学分析和基因组学，量化作物生长、解析果实品质差异，为育种选材提供依据。",
+    "画像解析、化学分析、ゲノム解析を組み合わせ、生長を定量化し、果実品質の違いを明らかにして、育種材料の選抜に役立てています。",
   ),
-  question: localize("Question", "问题", "問い"),
-  approach: localize("Approach", "方法", "アプローチ"),
-  evidence: localize("Evidence", "证据", "エビデンス"),
-  outputs: localize("Outputs", "产出", "成果"),
+  question: localize("Contribution", "研究贡献", "研究成果"),
+  approach: localize("Methods", "研究方法", "研究手法"),
+  evidence: localize("Highlights", "核心成果", "主な実績"),
+  outputs: localize("Papers & software", "论文与软件", "論文とソフトウェア"),
   enlarge: localize("Enlarge images", "放大查看图片", "画像を拡大"),
 };
 
@@ -105,7 +105,7 @@ export default function Research({ locale }: { locale: Locale }) {
                   );
                 })}
               </div>
-              <div className="tag-row">{theme.tags.map((tag) => <small key={tag}>{tag}</small>)}</div>
+              <div className="tag-row">{theme.tags.map((tag) => <small key={typeof tag === "string" ? tag : tag.en}>{typeof tag === "string" ? tag : tx(tag, locale)}</small>)}</div>
             </div>
           </article>
         ))}

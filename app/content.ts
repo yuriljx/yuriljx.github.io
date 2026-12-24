@@ -33,13 +33,6 @@ export const profile = {
   updated: localize("Updated December 2026", "更新于 2026 年 12 月", "2026年12月更新"),
 };
 
-export const keyNumbers = [
-  { value: 8, label: localize("Published peer-reviewed journal articles", "篇已发表同行评审期刊论文", "掲載済み査読付き原著論文") },
-  { value: 4, label: localize("First-author articles", "篇第一作者论文", "筆頭著者論文") },
-  { value: 2, label: localize("Preprints and manuscripts in review", "篇预印本及在审稿件", "プレプリント・審査中の原稿") },
-  { value: 2, label: localize("PI grant proposals under review", "项主持基金申请在审", "研究代表者として審査中の助成申請") },
-] as const;
-
 /* ------------------------------------------------------------------ */
 /* Latest activity                                                      */
 /* ------------------------------------------------------------------ */
@@ -50,9 +43,9 @@ export const latest = [
     label: localize("Dec 2026", "2026.12", "2026年12月"),
     kind: localize("Accepted", "论文录用", "掲載決定"),
     text: localize(
-      "The Horticulture Journal accepted a paper I co-authored on identifying blueberry cultivars from leaf and stomatal traits.",
-      "The Horticulture Journal 录用了我参与撰写的论文，研究如何利用叶片和气孔特征识别蓝莓品种。",
-      "葉と気孔の形質からブルーベリーの品種を識別する共著論文が The Horticulture Journal に採択されました。",
+      "My co-authors and I used leaf and stomatal traits to identify blueberry cultivars. The Horticulture Journal accepted the study.",
+      "我与合作者利用叶片和气孔性状鉴别蓝莓品种，论文获 The Horticulture Journal 接收。",
+      "葉と気孔の形質からブルーベリーの品種を識別した共同研究が、The Horticulture Journal に掲載決定しました。",
     ),
     href: "#publications",
   },
@@ -61,9 +54,9 @@ export const latest = [
     label: localize("Dec 2026", "2026.12", "2026年12月"),
     kind: localize("Accepted", "论文录用", "掲載決定"),
     text: localize(
-      "Plant, Cell & Environment accepted a paper I co-authored on how TTM3 promotes PIN cycling in Arabidopsis.",
-      "Plant, Cell & Environment 录用了我参与撰写的论文，探讨 TTM3 如何促进拟南芥 PIN 蛋白循环。",
-      "シロイヌナズナで TTM3 が PIN タンパク質の循環を促す仕組みを調べた共著論文が Plant, Cell & Environment に採択されました。",
+      "Plant, Cell & Environment accepted our study showing how TTM3 promotes PIN cycling in Arabidopsis.",
+      "我们揭示了 TTM3 促进拟南芥 PIN 蛋白循环的机制，论文获 Plant, Cell & Environment 接收。",
+      "シロイヌナズナでTTM3がPINタンパク質の循環を促す仕組みを調べた共同研究が、Plant, Cell & Environment に掲載決定しました。",
     ),
     href: "#publications",
   },
@@ -72,9 +65,9 @@ export const latest = [
     label: localize("Nov 2026", "2026.11", "2026年11月"),
     kind: localize("Teaching", "教学", "教育"),
     text: localize(
-      "Held a three-session online image-analysis series for graduate students outside computer science (8, 9 and 14 participants); lecture videos and teaching materials are now public.",
-      "举办面向非信息专业研究生的三回线上图像分析系列课（参加者 8、9、14 人），讲义视频与教材已公开。",
-      "非情報系大学院生向けの画像解析オンライン講座（全3回、参加者8・9・14名）を開催し、講義動画と教材を公開しました。",
+      "I designed and taught three hands-on image analysis classes in English. The videos, slides and Colab notebooks are open to everyone.",
+      "我独立设计并用英语讲授了三讲图像分析实操课，已公开全部课程视频、讲义和 Colab 练习。",
+      "英語で全3回の画像解析実習を企画し、講師を務めました。動画、スライド、Colabノートブックを公開しています。",
     ),
     href: "#teaching",
   },
@@ -83,9 +76,9 @@ export const latest = [
     label: localize("Oct 2026", "2026.10", "2026年10月"),
     kind: localize("Preprint", "预印本", "プレプリント"),
     text: localize(
-      "A sole-author preprint on allocating phenotyping records for genomic prediction in rice families is available on Research Square, with data and code on Zenodo.",
-      "关于水稻家系基因组预测中表型测定分配的独著预印本已在 Research Square 公开，数据和代码可在 Zenodo 查阅。",
-      "イネ家系のゲノム予測における表現型測定の配分を調べた単著プレプリントを Research Square で公開。データとコードは Zenodo で公開。",
+      "My single-author preprint shows how phenotyping a subset of a rice family improves genomic prediction within that family. I released the data and code on Zenodo.",
+      "我的独著预印本显示，测定目标水稻家系中部分个体的表型，可提高该家系内的基因组预测准确度。数据和代码已在 Zenodo 公开。",
+      "イネの対象家系の一部で表現型を測ると、家系内のゲノム予測精度が向上することを単著プレプリントで示しました。データとコードをZenodoで公開しています。",
     ),
     href: "https://doi.org/10.21203/rs.3.rs-11533831/v1",
   },
@@ -94,9 +87,9 @@ export const latest = [
     label: localize("8 Oct 2026", "2026.10.08", "2026年10月8日"),
     kind: localize("News", "报道", "研究紹介"),
     text: localize(
-      "Hokkaido University featured our study on monitoring grape berry growth with YOLOv8 and biology-informed smoothing.",
-      "北海道大学报道了我们利用 YOLOv8 与生物学约束平滑监测葡萄果粒生长的研究。",
-      "YOLOv8と生物学的制約付き平滑化によるブドウ果粒の成長モニタリング研究が、北海道大学のニュースで紹介されました。",
+      "Hokkaido University featured my first-author study on measuring grape growth from field photographs with YOLOv8.",
+      "北海道大学专题报道了我的第一作者研究，介绍如何用 YOLOv8 从田间照片中测量葡萄果粒生长。",
+      "北海道大学が、圃場写真とYOLOv8でブドウ果粒の生長を測定した私の筆頭著者論文を紹介しました。",
     ),
     href: "https://www.hokudai.ac.jp/news/2026/10/ai-13.html",
   },
@@ -105,9 +98,9 @@ export const latest = [
     label: localize("Oct 2026", "2026.10", "2026年10月"),
     kind: localize("Appointment", "任职", "着任"),
     text: localize(
-      "Joined the Experimental Farm of the Field Science Center for Northern Biosphere as a Postdoctoral Researcher.",
-      "转入北方生物圈领域科学中心 生物生产研究农场，任博士后研究员。",
-      "北方生物圏フィールド科学センター 生物生産研究農場の学術研究員に着任。",
+      "I joined Hokkaido University’s Experimental Farm as a postdoctoral researcher in plant breeding.",
+      "我加入北海道大学北方生物圈领域科学中心生物生产研究农场，开展植物育种博士后研究。",
+      "北海道大学北方生物圏フィールド科学センターの生物生産研究農場に博士研究員として着任し、植物育種の研究に取り組んでいます。",
     ),
   },
   {
@@ -115,9 +108,9 @@ export const latest = [
     label: localize("Sep 2026", "2026.09", "2026年9月"),
     kind: localize("Proposal", "基金申请", "研究費申請"),
     text: localize(
-      "Submitted a JSPS KAKENHI Early-Career Scientists proposal as PI: time-series imaging to predict shoot formation in rice culture tissue.",
-      "以主持人身份提交 JSPS 科研费若手研究申请：以时间序列图像早期判定水稻培养组织的成苗可能性。",
-      "研究代表者として科研費・若手研究に応募：時系列画像によるイネ培養組織のシュート形成可能性の早期判定。",
+      "I submitted a JSPS KAKENHI Early-Career Scientists proposal as principal investigator to predict shoot formation in rice cultures from time-series images.",
+      "我作为项目负责人提交了 JSPS 科研费青年研究申请，提出利用时序图像预测水稻培养组织的绿苗分化。",
+      "培養中のイネの時系列画像からシュート形成を予測する研究を、研究代表者として科研費・若手研究に申請しました。",
     ),
     href: "#research",
   },
@@ -126,9 +119,9 @@ export const latest = [
     label: localize("2026", "2026", "2026年"),
     kind: localize("Teaching", "教学", "教育"),
     text: localize(
-      "Three Japanese-language video lectures on deep learning in agriculture, produced for Hokkaido University's Smart Agriculture Education Hub (MAFF-commissioned).",
-      "为北海道大学智能农业教育基地制作的 3 部日语农业深度学习教学视频（农林水产省委托项目）。",
-      "北海道大学スマート農業教育拠点向けに、農業における深層学習に関する日本語講義動画3本を制作（農林水産省委託事業）。",
+      "I created three Japanese video lectures on deep learning in agriculture for Hokkaido University’s Smart Agriculture Education Hub, commissioned by Japan’s Ministry of Agriculture, Forestry and Fisheries.",
+      "我为北海道大学智慧农业教育基地独立制作了三部日语课程视频，讲解深度学习在农业中的应用，课程由日本农林水产省委托开发。",
+      "農林水産省委託事業の一環として、北海道大学のスマート農業教育拠点で、農業における深層学習を解説する日本語の講義動画を3本制作しました。",
     ),
     href: "#teaching",
   },
@@ -139,9 +132,9 @@ export const latest = [
 /* ------------------------------------------------------------------ */
 
 export const researchThread = localize(
-  "Across crops the question stays the same: what can be measured earlier, more cheaply and without destroying the material — and where do limited measurements change a selection decision?",
-  "无论哪种作物，问题都是同一个：哪些性状能更早、更省、且不破坏材料地被测量？有限的测量应该投在哪里，才能真正改变选择决策？",
-  "作物が変わっても問いは同じです。何を、より早く、より安価に、材料を壊さずに測れるか。そして限られた測定をどこに配分すれば選抜の判断が変わるか。",
+  "A photograph captures the size of a berry. A season of photographs reveals when it grows fastest.",
+  "一张照片能测出果粒有多大。一个生长季的照片能揭示它何时长得最快。",
+  "1枚の写真で果粒の大きさが分かります。ひとシーズン撮り続けると、いつ最も速く生長するかが見えてきます。",
 );
 
 export const researchThemes = [
@@ -151,26 +144,31 @@ export const researchThemes = [
     status: localize("Current", "当前", "現在"),
     title: localize("Rice breeding methods", "水稻育种方法", "イネ育種法"),
     question: localize(
-      "Which anther-culture calli will form green shoots — and can that be called early, from images, without disturbing the culture?",
-      "哪些花药培养愈伤组织会长出绿色苗？能否在早期仅凭图像、不干扰培养就做出判断？",
-      "どの葯培養カルスが緑色シュートを形成するのか。培養を乱さず、画像だけで早期に判定できるか。",
+      "Tracking rice regeneration and improving prediction within breeding families",
+      "逐个追踪水稻再生过程，提高家系内基因组预测准确度",
+      "イネの再分化を追跡し、家系内のゲノム予測精度を高める",
     ),
     body: localize(
-      "Rice anther-culture and microspore-isolation experiments for doubled-haploid production, with individual calli tracked by time-series imaging and every step kept in traceable experiment records. A sole-author Research Square preprint reports that phenotyping some individuals from the target family improved within-family prediction accuracy in rice NAM families. The selected lines did not consistently show higher yields.",
-      "开展面向双单倍体（DH）生产的水稻花药培养与小孢子分离实验，以时间序列图像追踪单个愈伤组织，并保留完整可追溯的实验记录。一篇发表于 Research Square 的独著预印本报告，在水稻 NAM 家系中，测定目标家系部分个体的表型提高了家系内预测准确度，但入选品系的产量并非总能提高。",
-      "倍加半数体（DH）作出のためのイネ葯培養・小胞子単離実験を行い、個々のカルスを時系列画像で追跡し、全工程を追跡可能な実験記録として残しています。Research Square の単著プレプリントでは、イネNAM家系で対象家系の一部を表現型測定に加えると、家系内の予測精度は向上するものの、選抜系統の収量向上には必ずしも結びつかないことを報告しています。",
+      "I built CallusTrack to follow individual rice calli across images and study early signs of green shoot formation in anther culture. In a separate analysis of rice NAM families, I showed that measuring traits in a subset of the target family improved genomic prediction accuracy within that family.",
+      "我开发了 CallusTrack，在花药培养的连续图像中追踪每一块愈伤组织，研究绿苗分化的早期信号。在另一项水稻 NAM 群体研究中，我发现测定目标家系中部分个体的表型，能提高该家系内的基因组预测准确度。",
+      "葯培養で生じたカルスを個体ごとに追跡するCallusTrackを開発し、緑色シュート形成の初期兆候を調べています。別の研究では、イネのNAM集団を用い、予測対象の家系の一部で表現型を測定すると、その家系内のゲノム予測精度が向上することを示しました。",
     ),
     evidence: [
-      { value: "PI", label: localize("JSPS KAKENHI proposal, under review", "JSPS 科研费申请（主持，在审）", "科研費・若手研究（代表、審査中）") },
-      { value: "1", label: localize("Sole-author preprint (Research Square)", "篇独著预印本（Research Square）", "単著プレプリント（Research Square）") },
-      { value: "DOI", label: localize("Open reproduction package (Zenodo)", "开放复现软件包（Zenodo）", "再現用パッケージ（Zenodo）") },
+      { value: "4,940", label: localize("Prediction cells evaluated", "个预测单元纳入评估", "評価した予測セル数") },
+      { value: "1", label: localize("Single-author preprint", "篇独著预印本", "単著プレプリント") },
+      { value: "DOI", label: localize("Data and code on Zenodo", "数据与代码已在 Zenodo 公开", "データとコードをZenodoで公開") },
     ],
     links: [
-      { label: localize("Reproduction package", "复现软件包", "再現パッケージ"), href: "#software-rice-gs" },
+      { label: localize("Prediction toolkit", "预测评估工具包", "予測評価ツール"), href: "#software-rice-gs" },
       { label: "CallusTrack", href: "#tool-callustrack" },
       { label: "Rice DH Record System", href: "#tool-rice-dh-record" },
     ],
-    tags: ["Anther culture", "Doubled haploids", "Time-series imaging", "Genomic prediction"],
+    tags: [
+      localize("Anther culture", "花药培养", "葯培養"),
+      localize("Doubled haploids", "双单倍体", "倍加半数体"),
+      localize("Time-series imaging", "时序成像", "時系列撮影"),
+      localize("Genomic prediction", "基因组预测", "ゲノム予測"),
+    ],
     images: [
       { src: "/research/anther-culture.webp", width: 1600, height: 1067, alt: localize("Rice anther-culture material in a Petri dish with a scale reference", "培养皿中带尺度参照的水稻花药培养材料", "スケール参照を含むシャーレ内のイネ葯培養材料"), caption: localize("Anther-culture material", "花药培养材料", "葯培養材料") },
       { src: "/research/microspore-fluorescence.webp", width: 640, height: 480, alt: localize("Fluorescence micrograph of isolated rice microspores", "分离水稻小孢子的荧光显微图", "単離イネ小胞子の蛍光顕微鏡像"), caption: localize("Isolated microspores, fluorescence", "分离小孢子荧光观察", "単離小胞子の蛍光観察") },
@@ -183,25 +181,30 @@ export const researchThemes = [
     status: localize("Published", "已发表", "発表済み"),
     title: localize("Non-destructive phenotyping in the field", "田间无损表型", "圃場における非破壊表現型評価"),
     question: localize(
-      "Can ordinary field photographs replace calipers for following fruit growth through a season?",
-      "普通的田间照片，能否替代卡尺，追踪果实整个季节的生长？",
-      "普通の圃場写真で、ノギスに代わって果実の一季節の成長を追えるか。",
+      "Tracing a season of grape growth from vineyard photographs",
+      "用田间照片还原葡萄果粒整个生长季的变化",
+      "圃場写真からブドウ果粒の生長をシーズンを通して追跡",
     ),
     body: localize(
-      "An end-to-end pipeline recovers grape-berry growth curves from field photographs: object detection (YOLOv8), scale conversion, biology-informed smoothing and double-sigmoid fitting. As co-author, I contributed to related image-based studies on RGB estimation of haskap fruit quality, apple cultivar recognition and foundation-model-assisted leaf and stomatal phenotyping of blueberry (accepted, Hortic. J.).",
-      "建立从普通田间照片恢复葡萄果粒生长曲线的完整流程：目标检测（YOLOv8）、尺度换算、生物学约束平滑与双 S 型拟合。作为合作作者，参与蓝靛果 RGB 品质估算、苹果品种识别，以及基础模型辅助的蓝莓叶片与气孔表型品种分类（已接收，Hortic. J.）等相关图像研究。",
-      "圃場写真からブドウ果粒の成長曲線を復元する一貫したパイプラインを構築しました：物体検出（YOLOv8）、スケール換算、生物学的制約付き平滑化、二重シグモイド曲線の当てはめ。共著者として、ハスカップのRGB品質推定、リンゴ品種識別、基盤モデルを用いたブルーベリーの葉・気孔表現型（The Horticulture Journal 採択済み）など、関連する画像研究にも参加しています。",
+      "I combined YOLOv8, scale calibration and biology-informed smoothing to fit double-sigmoid growth curves. Against caliper measurements of 89 detached berries, image estimates achieved R² = 0.97 with a mean absolute error of 0.8 mm. I also collaborated on image analysis for haskap fruit quality, apple cultivar identification and blueberry leaf and stomatal traits.",
+      "我用 YOLOv8 识别果粒，将像素换算成毫米，再根据生长规律平滑时序数据，拟合双 S 型生长曲线。用 89 颗离体果实的卡尺实测值验证，图像测量的 R² 达到 0.97，平均绝对误差为 0.8 毫米。我还参与了蓝靛果品质估测、苹果品种识别和蓝莓叶片及气孔表型研究。",
+      "YOLOv8で果粒を検出し、画素数をミリメートルに換算して、生長特性に沿って平滑化した時系列に二重シグモイド曲線を当てはめる手法を開発しました。採取した89粒のノギス実測値との比較で、決定係数は0.97、平均絶対誤差は0.8 mmでした。ハスカップの品質推定、リンゴの品種識別、ブルーベリーの葉と気孔の画像解析にも携わりました。",
     ),
     evidence: [
       { value: "0.931", label: localize("Detection mAP50 (validation set)", "检测 mAP50（验证集）", "検出 mAP50（検証用データ）") },
-      { value: "0.97", label: localize("R² vs calipers, 89 detached berries", "与卡尺对比 R²（89 个离体果）", "ノギス実測との R²（離脱果 89 個）") },
+      { value: "0.97", label: localize("R² against caliper measurements", "与卡尺实测值对比的 R²", "ノギス実測値との決定係数") },
       { value: "0.8 mm", label: localize("Mean absolute error", "平均绝对误差", "平均絶対誤差") },
     ],
     links: [
       { label: localize("Hortic. J. 2026 (first author)", "Hortic. J. 2026（第一作者）", "Hortic. J. 2026（筆頭）"), href: "https://doi.org/10.2503/hortj.SZD-110" },
       { label: "Grape_Length", href: "#software-grape-length" },
     ],
-    tags: ["YOLOv8", "Scale calibration", "Time series", "Double-sigmoid growth"],
+    tags: [
+      "YOLOv8",
+      localize("Scale calibration", "尺度校准", "スケール補正"),
+      localize("Time series", "时间序列", "時系列"),
+      localize("Double-sigmoid growth", "双 S 型生长", "二重シグモイド生長曲線"),
+    ],
     images: [
       { src: "/research/grape-field.webp", width: 1400, height: 1000, alt: localize("Grape berries photographed in the field with a scale reference", "带尺度参照拍摄的田间葡萄果粒", "スケール参照とともに撮影した圃場のブドウ果粒"), caption: localize("Field photograph with scale reference", "带尺度参照的田间照片", "スケール参照付きの圃場写真") },
       { src: "/software/grape/detection-results.webp", width: 1600, height: 720, alt: localize("YOLO detections of individual grape berries", "逐颗葡萄果粒的 YOLO 检测框", "ブドウ果粒ごとのYOLO検出枠"), caption: localize("Berry-level detections", "逐果粒检测", "果粒単位の検出") },
@@ -214,17 +217,17 @@ export const researchThemes = [
     status: localize("PhD series", "博士系列研究", "博士論文研究"),
     title: localize("Ploidy, phenotype and fruit quality", "倍性、表型与果实品质", "倍数性・表現型・果実品質"),
     question: localize(
-      "How does ploidy level shape morphology, reproduction and fruit chemistry in haskap — and what does that mean for breeding?",
-      "倍性水平如何塑造蓝靛果的形态、繁殖与果实化学组成？这对育种意味着什么？",
-      "倍数性はハスカップの形態・繁殖・果実成分をどう形づくるのか。それは育種に何を意味するのか。",
+      "Connecting chromosome variation to fruit quality in haskap",
+      "揭示蓝靛果染色体变异与果实品质的联系",
+      "ハスカップの染色体数の変異と果実品質の関係を解明",
     ),
     body: localize(
-      "Polyploid and aneuploid haskap (Lonicera caerulea subsp. edulis) plants and their progeny were characterized and ploidy level was linked to morphology, reproductive traits, biochemical composition and integrated fruit quality — a three-paper first-author series that forms my PhD thesis.",
-      "系统表征蓝靛果忍冬（Lonicera caerulea subsp. edulis）多倍体、非整倍体植株及其后代，将倍性水平与形态、繁殖性状、生化组成及综合果实品质相关联，形成 3 篇第一作者系列论文，构成博士学位论文主体。",
-      "ハスカップ（Lonicera caerulea subsp. edulis）の倍数体・異数体とその後代を特性評価し、倍数性を形態、繁殖形質、生化学成分、総合的な果実品質と結び付けました。筆頭著者論文3報のシリーズで、博士論文の中核です。",
+      "Across three first-author papers, I linked ploidy in haskap to plant form, reproduction and fruit quality. I used flow cytometry to characterize polyploid and aneuploid plants and their offspring, then compared fruit sugars, organic acids and phenolics across ploidy levels.",
+      "我以三篇第一作者论文系统阐明蓝靛果倍性与植株形态、繁殖性状及果实品质的联系。我用流式细胞术鉴定多倍体、非整倍体及其后代的倍性，并比较不同倍性果实的糖、有机酸和酚类成分。",
+      "筆頭著者論文3報で、ハスカップの倍数性と植物体の形態、繁殖特性、果実品質との関係を明らかにしました。フローサイトメトリーで倍数体・異数体とその後代の倍数性を調べ、果実中の糖、有機酸、フェノール類を倍数性別に比較しました。",
     ),
     evidence: [
-      { value: "3", label: localize("First-author papers in the series", "篇第一作者系列论文", "筆頭著者論文（シリーズ）") },
+      { value: "3", label: localize("First-author papers from my PhD", "篇博士期间的第一作者论文", "博士論文の基となった筆頭著者論文") },
       { value: "GC–MS", label: localize("Sugars, organic acids and phenolics", "糖、有机酸与酚类", "糖・有機酸・フェノール類") },
       { value: "FCM", label: localize("Ploidy by flow cytometry", "流式细胞术测定倍性", "フローサイトメトリーによる倍数性判定") },
     ],
@@ -233,7 +236,12 @@ export const researchThemes = [
       { label: "Sci. Hortic. 2024", href: "https://doi.org/10.1016/j.scienta.2023.112831" },
       { label: "Euphytica 2025", href: "https://doi.org/10.1007/s10681-025-03532-5" },
     ],
-    tags: ["Polyploidy", "Aneuploidy", "Fruit quality", "GC–MS"],
+    tags: [
+      localize("Polyploidy", "多倍性", "倍数性"),
+      localize("Aneuploidy", "非整倍性", "異数性"),
+      localize("Fruit quality", "果实品质", "果実品質"),
+      "GC–MS",
+    ],
     images: [
       { src: "/research/haskap-field.webp", width: 1600, height: 1200, alt: localize("Haskap fruit on the plant in the field", "田间植株上的蓝靛果果实", "圃場で結実したハスカップ"), caption: localize("Haskap in the field", "田间蓝靛果", "圃場のハスカップ") },
       { src: "/research/haskap-fruit.webp", width: 1600, height: 1200, alt: localize("Harvested haskap fruit", "采收的蓝靛果果实", "収穫したハスカップ果実"), caption: localize("Fruit for quality assessment", "用于品质评价的果实", "品質評価用の果実") },
@@ -421,16 +429,16 @@ export const callusVisuals = [
   v(
     "/software/callustrack/annotation-workspace.webp", 1446, 950,
     localize(
-      "Two rice calli with manually refined green outlines in the CallusTrack research interface",
-      "CallusTrack 研究版复核界面中两块水稻愈伤组织的绿色轮廓，已由人工修边",
-      "CallusTrack研究版の確認画面。2個のイネカルスを囲む緑の輪郭は手動で補正済み",
+      "CallusTrack outlines two rice calli in green for review",
+      "CallusTrack 用绿色轮廓标出两块水稻愈伤组织，供逐一复核",
+      "CallusTrackで2つのイネカルスの輪郭を緑色で表示した確認画面",
     ),
-    localize("Protocol 1.4 review panel · English translation", "Protocol 1.4 复核面板（英文译图）", "Protocol 1.4 確認パネル（英訳）"),
+    localize("Callus segmentation and review", "愈伤组织分割与复核", "カルスの領域分割と確認"),
   ),
   v(
     "/research/rice-callus.jpg", 638, 638,
-    localize("Close-up of the rice callus shown on the right, without the mask", "右侧水稻愈伤组织的未标注特写", "右側のイネカルスの拡大写真（マスクなし）"),
-    localize("Callus before annotation", "标注前的愈伤组织", "アノテーション前のカルス"),
+    localize("Close-up of a rice callus before annotation", "标注前的水稻愈伤组织特写", "アノテーション前のイネカルスの拡大写真"),
+    localize("Original callus photograph", "愈伤组织原始照片", "カルスの原画像"),
   ),
 ];
 
@@ -440,16 +448,20 @@ export const openSoftware = [
     title: "Grape_Length",
     meta: localize("Companion code · Hortic. J. 2026", "论文配套代码 · Hortic. J. 2026", "論文付属コード・Hortic. J. 2026"),
     summary: localize(
-      "Grape-berry detection, scale conversion, time-series processing and biology-informed smoothing — the companion code to the published field growth study.",
-      "葡萄果粒检测、尺度换算、时间序列整理与生物学约束平滑——已发表田间生长研究的配套代码。",
-      "ブドウ果粒の検出、スケール換算、時系列整理、生物学的制約付き平滑化。圃場成長研究（既発表）の付属コードです。",
+      "Grape_Length converts vineyard photographs into growth curves so researchers can compare how quickly berries grow across the season.",
+      "Grape_Length 把葡萄园的连续照片转化为生长曲线，便于比较不同样本在各阶段的果粒生长速度。",
+      "Grape_Lengthはブドウ園で撮影した写真を生長曲線に変換し、時期ごとの果粒の生長速度を試料間で比較できるようにします。",
     ),
     points: [
-      localize("Detection on ordinary field photographs with a scale reference", "基于带尺度参照的普通田间照片进行检测", "スケール参照付きの普通の圃場写真で検出"),
-      localize("Per-sample time series across dates", "跨日期的逐样本时间序列", "日付をまたぐ個体別の時系列"),
-      localize("Smoothing that respects how berries actually grow", "遵循果粒真实生长规律的平滑", "果粒の実際の成長様式に沿った平滑化"),
+      localize("Detect individual berries and convert pixels to millimetres", "自动识别果粒，按比例尺将像素换算为毫米", "果粒を個別に検出し、画素数をミリメートルに換算"),
+      localize("Trace each sample’s growth across dates", "按样本串联每次拍摄的测量结果", "撮影日ごとに各試料の生長を追跡"),
+      localize("Smooth growth curves using berry development patterns", "依据果粒发育规律平滑生长曲线", "果粒の発育特性に沿って生長曲線を平滑化"),
     ],
-    stack: ["Python", "YOLOv8", "Time series"],
+    stack: [
+      "Python",
+      "YOLOv8",
+      localize("Time series", "时间序列", "時系列"),
+    ],
     links: [
       { label: "GitHub", href: "https://github.com/yuriljx/Grape_Length" },
       { label: localize("Paper", "论文", "論文"), href: "https://doi.org/10.2503/hortj.SZD-110" },
@@ -462,19 +474,23 @@ export const openSoftware = [
   },
   {
     slug: "rice-gs",
-    title: "Rice genomic selection: frozen-prediction reproduction",
+    title: "Rice genomic prediction toolkit",
     meta: localize("v1.0.0 · Zenodo DOI · MIT", "v1.0.0 · Zenodo DOI · MIT", "v1.0.0・Zenodo DOI・MIT"),
     summary: localize(
-      "A Python/NumPy package that re-scores archived genomic-prediction outputs from rice NAM, MAGIC and IRRI analyses and reproduces the reported accuracy metrics for the target-family phenotyping study.",
-      "Python/NumPy 软件包：对水稻 NAM、MAGIC、IRRI 分析中存档的基因组预测结果重新评分，复现目标家系表型研究所报告的预测精度指标。",
-      "イネNAM・MAGIC・IRRI解析で保存したゲノム予測結果を再採点し、標的家系表現型研究で報告した予測精度を再現する Python/NumPy パッケージです。",
+      "I built this Python package to compare genomic prediction accuracy across rice NAM, MAGIC and IRRI analyses. It calculates the study’s metrics directly from archived predictions.",
+      "我开发了这套 Python 工具，直接从已保存的预测结果计算研究指标，比较水稻 NAM、MAGIC 和 IRRI 分析中的基因组预测准确度。",
+      "イネのNAM、MAGIC、IRRIの解析でゲノム予測精度を比較するPythonパッケージを開発しました。保存した予測値から研究で用いた評価指標を算出します。",
     ),
     points: [
-      localize("Scores 4,940 frozen prediction cells into 9,240 metric rows", "对 4,940 个冻结预测单元评分，生成 9,240 行指标", "保存済み予測 4,940 セルを採点し、9,240 行の指標を出力"),
-      localize("No downloads, model fitting or tuning — prediction-to-result only", "不下载、不拟合、不调参——只做从预测到结果的复算", "ダウンロード・モデル推定・調整は行わず、予測から結果までのみを再計算"),
-      localize("Missing or mismatched inputs fail explicitly", "输入缺失或不匹配时明确报错", "入力の欠落・不一致は明示的にエラー"),
+      localize("Score 4,940 prediction cells in a single workflow", "一次评估 4,940 个预测单元", "4,940セルの予測結果を一括評価"),
+      localize("Generate 9,240 rows of metrics for comparison", "输出 9,240 行可直接比较的指标", "比較用の評価指標を9,240行出力"),
+      localize("Check that inputs match before scoring", "计算前自动核对输入文件", "計算前に入力データの整合性を自動確認"),
     ],
-    stack: ["Python 3.12", "NumPy", "Reproducibility"],
+    stack: [
+      "Python 3.12",
+      "NumPy",
+      localize("Reproducibility", "结果复现", "再現性"),
+    ],
     links: [
       { label: "GitHub", href: "https://github.com/yuriljx/rice-genomic-selection-validation" },
       { label: "doi.org/10.5281/zenodo.23438608", href: "https://doi.org/10.5281/zenodo.23438608" },
@@ -486,23 +502,34 @@ export const openSoftware = [
     title: "CallusTrack",
     meta: localize("v0.7.0 · Zenodo DOI", "v0.7.0 · Zenodo DOI", "v0.7.0・Zenodo DOI"),
     summary: localize(
-      "Keeps each callus's identity stable across a culture-image sequence, with editable instance masks, explicit review states and controlled export of masks, tables and QC overlays.",
-      "在整段培养图像序列中保持每个愈伤组织身份稳定；实例掩膜可编辑、审查状态明确，并可受控导出掩膜、表格与质控叠加图。",
-      "培養画像の系列全体で各カルスの同一性を保ち、編集可能なインスタンスマスク、明示的なレビュー状態、マスク・表・QCオーバーレイの管理付き出力を備えます。",
+      "I built CallusTrack so researchers can follow the same callus from one photograph to the next. A single workspace brings together segmentation, manual refinement and quality control.",
+      "我开发的 CallusTrack 能在连续图像中追踪同一块愈伤组织，让研究者在一个界面完成分割、轮廓精修和质量检查。",
+      "連続撮影した画像で同じカルスを追跡できるよう、CallusTrackを開発しました。領域分割、輪郭の修正、品質確認を一つの画面で行えます。",
     ),
     points: [
-      localize("Persistent callus identities across images", "跨图像保持愈伤组织身份", "画像間でカルスの同一性を保持"),
-      localize("Editable masks and explicit review states", "可编辑掩膜与明确的复核状态", "編集可能なマスクと明示的なレビュー状態"),
-      localize("Checked exports of annotations and tables", "注释与表格的整合性检查及导出", "注釈・表の整合性を確認して出力"),
+      localize("Keep the same ID for each callus across dates", "跨日期保持每块愈伤组织的唯一编号", "撮影日をまたいで各カルスのIDを維持"),
+      localize("Refine outlines and record review decisions", "逐个修正轮廓并记录复核结果", "輪郭を修正し、確認結果を記録"),
+      localize("Export masks, tables and quality control overlays", "导出掩膜、数据表和质检叠加图", "マスク、表、確認用の重ね合わせ画像を出力"),
     ],
-    stack: ["Browser-based", "Annotation", "Quality control"],
+    stack: [
+      localize("Browser-based", "浏览器端", "ブラウザ対応"),
+      localize("Annotation", "图像标注", "画像アノテーション"),
+      localize("Quality control", "质量控制", "品質管理"),
+    ],
     links: [
       { label: "DOI · v0.7.0", href: "https://doi.org/10.5281/zenodo.23949162" },
-      { label: localize("Earlier showcase (v0.5.0)", "早期展示仓库（v0.5.0）", "旧ショーケース（v0.5.0）"), href: "https://github.com/yuriljx/callustrack-showcase" },
+      { label: localize("Explore the workflow", "查看操作流程", "操作の流れを見る"), href: "https://github.com/yuriljx/callustrack-showcase" },
     ],
     visuals: callusVisuals,
   },
 
+] as const;
+
+export const keyNumbers = [
+  { value: publications.length, label: localize("Peer-reviewed articles published", "篇已发表期刊论文", "掲載済み査読論文") },
+  { value: publications.filter((paper) => paper.self === 0).length, label: localize("First-author articles", "篇第一作者论文", "筆頭著者論文") },
+  { value: acceptedManuscripts.length, label: localize("Additional articles accepted", "篇已接收论文", "掲載決定の論文") },
+  { value: openSoftware.length, label: localize("Open software projects", "个公开软件项目", "公開ソフトウェア") },
 ] as const;
 
 export const researchTools = [
@@ -511,16 +538,18 @@ export const researchTools = [
     title: "Rice DH Record System",
     version: "v0.7.2",
     summary: localize(
-      "Threads sowing, panicle collection, cold treatment, anther culture, regeneration and ploidy determination into one auditable record chain, with planned values beside observed ones.",
-      "把播种、采穗、低温处理、花药培养、再生与倍性判定串成一条可审计的记录链，每一步并置计划值与实际值。",
-      "播種・穂採取・低温処理・葯培養・再分化・倍数性判定を一本の監査可能な記録に束ね、各段階で計画値と実測値を並置します。",
+      "Trace each rice line from sowing through anther culture to regeneration and ploidy testing. Link every step to its source material and compare planned and observed values side by side.",
+      "从播种、取穗到花药培养、植株再生和倍性鉴定，逐步追溯每个水稻品系的来源，并排对照计划与实测结果。",
+      "播種、穂の採取、葯培養、植物体再生、倍数性判定まで、各系統の由来と処理履歴をたどり、計画値と実測値を比較できます。",
     ),
-    features: ["Plan vs actual", "Lineage", "Local SQLite"],
+    features: [
+      localize("Experiment planning", "实验计划", "実験計画"),
+      localize("Lineage tracking", "谱系追踪", "系譜管理"),
+      localize("Local SQLite", "本地 SQLite", "ローカルSQLite"),
+    ],
     link: "https://github.com/yuriljx/rice-dh-record-system-showcase",
     visuals: [
-      v("/software/rice-dh/workflow-overview.webp", 1800, 1080, localize("Synthetic overview of the traceable rice DH workflow", "可追溯水稻 DH 工作流的合成概览", "追跡可能なイネDHワークフローの合成概要"), localize("Workflow stages, checkpoints and handoffs", "工作流阶段、检查点与交接", "ワークフロー段階、チェックポイント、引き継ぎ")),
-      v("/software/rice-dh/research-dashboard.webp", 1800, 1080, localize("Synthetic operating dashboard for rice DH records", "水稻 DH 记录系统的合成操作面板", "イネDH記録システムの合成運用ダッシュボード"), localize("Plans, material status and QC alerts in one view", "计划、材料状态与质控提醒集中呈现", "計画・材料状態・QC通知を一画面に集約")),
-      v("/software/rice-dh/lineage-evidence.webp", 1800, 1080, localize("Synthetic lineage and evidence view for rice DH materials", "水稻 DH 材料的合成谱系与证据视图", "イネDH材料の合成系譜・証拠画面"), localize("Source-to-outcome lineage with recorded evidence", "从来源到结果的谱系与记录证据", "由来から結果までの系譜と記録証拠")),
+      v("/software/rice-dh/workflow.svg", 1020, 600, localize("Rice doubled haploid workflow from seed to ploidy testing", "水稻双单倍体育种从播种到倍性鉴定的流程", "播種から倍数性判定までのイネ倍加半数体育成の流れ"), localize("Tracing a rice line through anther culture", "追踪水稻品系的花药培养历程", "葯培養を経たイネ系統の履歴")),
     ],
   },
   {
@@ -528,16 +557,18 @@ export const researchTools = [
     title: "Rice Genome Resource Finder",
     version: "v7.14.0",
     summary: localize(
-      "Searches NCBI Assembly, SRA, BioSample, ENA and DDBJ from cultivar names and aliases, merges duplicate accessions and exports an audit workbook with provenance and warnings.",
-      "以品种名及别名一次检索 NCBI Assembly、SRA、BioSample、ENA 与 DDBJ，合并重复 accession，并导出带来源与警告的审计工作簿。",
-      "品種名と別名から NCBI Assembly・SRA・BioSample・ENA・DDBJ を一括検索し、重複アクセッションを統合、来歴と警告を保持した監査ワークブックを出力します。",
+      "Find rice genome resources across NCBI Assembly, SRA, BioSample, ENA and DDBJ using cultivar names and aliases. Merge duplicate accessions and export a workbook with links back to each source.",
+      "输入品种名和别名，一次检索 NCBI Assembly、SRA、BioSample、ENA 和 DDBJ，合并重复登录号，导出可追溯到原始数据库的工作簿。",
+      "品種名と別名でNCBI Assembly、SRA、BioSample、ENA、DDBJを横断検索し、重複するアクセッションを統合して、出典をたどれるワークブックにまとめます。",
     ),
-    features: ["Alias expansion", "Multi-source search", "Audit workbook"],
+    features: [
+      localize("Cultivar aliases", "品种别名", "品種の別名"),
+      localize("Database search", "跨库检索", "横断検索"),
+      localize("Workbook export", "工作簿导出", "表形式で出力"),
+    ],
     link: "https://github.com/yuriljx/rice-genome-resource-finder-showcase",
     visuals: [
-      v("/software/genome/interface-overview.webp", 1800, 1012, localize("Synthetic interface overview for rice genome resource discovery", "水稻基因组资源检索的合成界面概览", "イネゲノム資源探索の合成画面概要"), localize("Input scope and source coverage", "输入范围与来源覆盖", "入力範囲と情報源カバレッジ")),
-      v("/software/genome/search-options.webp", 1800, 1012, localize("Synthetic search options for public rice genome resources", "公共水稻基因组资源的合成搜索选项", "公開イネゲノム資源の合成検索条件"), localize("Alias-aware connectors and search controls", "别名感知连接器与搜索控制", "別名対応コネクタと検索制御")),
-      v("/software/genome/audit-output.webp", 1800, 1012, localize("Synthetic audit output from the rice genome resource finder", "水稻基因组资源检索工具的合成审计输出", "イネゲノム資源検索ツールの合成監査出力"), localize("Candidates, provenance and retained warnings", "候选结果、来源与保留警告", "候補・来歴・保持された警告")),
+      v("/software/genome/workflow.svg", 1020, 600, localize("Rice cultivar names connect to five genomic data sources and a consolidated workbook", "通过品种名关联五个基因组数据源，汇总至同一工作簿", "イネの品種名を手がかりに5つのデータベースを検索し、結果を統合する流れ"), localize("From cultivar names to genomic resources", "从品种名定位基因组资源", "品種名からゲノム情報を探す")),
     ],
   },
   {
@@ -545,16 +576,18 @@ export const researchTools = [
     title: "Rice Trait Evidence Explorer",
     version: "v0.8.4",
     summary: localize(
-      "Cultivar cards, trait search and pairwise comparison in which every value is indexed to its source, so comparisons show the strength of — and gaps in — the evidence.",
-      "品种卡、性状检索与双品种对比；每个性状值都索引到来源，对比时同时呈现证据强度与缺口。",
-      "品種カード・形質検索・二品種比較。各値を出典に索引付けし、比較の際に根拠の強さと欠落も示します。",
+      "Search rice cultivars by trait, compare two varieties side by side and trace each measurement back to its original source.",
+      "按性状查找水稻品种，并排比较两个品种的表现，逐项追溯每个测量值的原始出处。",
+      "形質からイネ品種を検索し、2品種の測定値を並べて比較できます。各値から原典をたどれます。",
     ),
-    features: ["Cultivar cards", "Evidence comparison", "Curation queue"],
+    features: [
+      localize("Cultivar profiles", "品种档案", "品種情報"),
+      localize("Trait comparison", "性状对照", "形質比較"),
+      localize("Source tracking", "来源追溯", "出典確認"),
+    ],
     link: "https://github.com/yuriljx/rice-trait-evidence-explorer-showcase",
     visuals: [
-      v("/software/trait/evidence-overview.webp", 1800, 1012, localize("Synthetic rice trait evidence overview", "合成水稻性状证据概览", "合成イネ形質エビデンス概要"), localize("Cultivar records and evidence status", "品种记录与证据状态", "品種記録とエビデンス状態")),
-      v("/software/trait/comparison-panel.webp", 1800, 1012, localize("Synthetic comparison of rice trait evidence", "合成水稻性状证据对比", "合成イネ形質エビデンス比較"), localize("Trait-level comparison with evidence states", "带证据状态的逐性状对比", "エビデンス状態付きの形質別比較")),
-      v("/software/trait/coverage-dashboard.webp", 1800, 1012, localize("Synthetic rice trait evidence coverage dashboard", "合成水稻性状证据覆盖面板", "合成イネ形質エビデンス・カバレッジ画面"), localize("Coverage, gaps and curation priorities", "覆盖范围、缺口与校订优先级", "カバレッジ・欠落・キュレーション優先度")),
+      v("/software/trait/workflow.svg", 1020, 600, localize("Workflow for comparing rice cultivars using source-linked trait records", "依据带出处的性状记录比较水稻品种的流程", "出典付きの形質記録を用いてイネ品種を比較する流れ"), localize("Comparing traits across cultivars", "跨品种对照性状", "品種間の形質比較")),
     ],
   },
   {
@@ -562,16 +595,18 @@ export const researchTools = [
     title: "RicePerturbNet",
     version: "v0.16.0.dev2",
     summary: localize(
-      "Organizes public and synthetic evidence by provenance, biological context and analysis unit, with an explicit layer separating what data document from what would be a scientific claim.",
-      "按来源、生物学语境与分析单元组织公共与合成证据，并以显式层区分“数据所记录的内容”与“构成科学声明的内容”。",
-      "公開・合成エビデンスを来歴・生物学的文脈・解析単位で整理し、データが記録する内容と科学的主張を明示的な層で区別します。",
+      "RicePerturbNet connects public datasets to sample metadata and experimental conditions. Researchers can check sample groupings with principal component analysis and trace each analysis back to its source.",
+      "RicePerturbNet 将公共数据集与样本信息、实验条件关联起来。研究者可以通过主成分分析检查样本分组，并追溯每项分析的数据来源。",
+      "RicePerturbNetは公開データセットに試料情報と実験条件を結び付けます。主成分分析で試料のまとまりを確認し、解析ごとに元のデータをたどれます。",
     ),
-    features: ["Evidence registry", "Source QC", "Claim boundaries"],
+    features: [
+      localize("Dataset catalogue", "数据集目录", "データ一覧"),
+      localize("Sample metadata", "样本信息", "試料情報"),
+      localize("Sample PCA", "主成分分析", "主成分分析"),
+    ],
     link: "https://github.com/yuriljx/riceperturbnet-showcase",
     visuals: [
-      v("/software/riceperturb/architecture-overview.webp", 1800, 1012, localize("Synthetic RicePerturbNet architecture overview", "合成 RicePerturbNet 架构概览", "合成RicePerturbNetアーキテクチャ概要"), localize("Evidence registry and bounded outputs", "证据登记与有边界的输出", "エビデンス登録と境界付き出力")),
-      v("/software/riceperturb/scope-boundaries.webp", 1800, 1012, localize("Synthetic RicePerturbNet scope and claim boundaries", "合成 RicePerturbNet 范围与声明边界", "合成RicePerturbNetの範囲・主張境界"), localize("Boundary between documentation and claims", "文档输出与科学声明的边界", "文書化と主張の境界")),
-      v("/software/riceperturb/pca-qc-public-data.webp", 1800, 1414, localize("PCA quality-control example using public data", "使用公共数据的 PCA 质量控制示例", "公開データを用いたPCA品質管理例"), localize("Public-data PCA as a QC example only", "仅作质量控制示例的公共数据 PCA", "QC例に限定した公開データPCA")),
+      v("/software/riceperturb/pca-qc-public-data.webp", 1800, 1414, localize("Principal component analysis of GSE191268 samples by genotype and temperature", "GSE191268 样本按基因型与温度标记的主成分分析图", "遺伝子型と温度別に示したGSE191268試料の主成分分析図"), localize("GSE191268 · Sample quality control by PCA", "GSE191268 · 用主成分分析检查样本分组", "GSE191268・主成分分析による試料の品質確認")),
     ],
   },
 ] as const;
@@ -705,9 +740,9 @@ export const teaching: readonly TeachingItem[] = [
     period: "2026.11",
     title: localize("From images to testable questions: online image-analysis series", "从图像到可检验问题：在线图像分析系列课程", "画像データから検証可能な問いを立てる：画像解析オンライン連続講座"),
     text: localize(
-      "Independently organized and taught a three-session online series in English for graduate students outside computer science, held on 2, 3 and 6 November 2026 with 8, 9 and 14 participants. Lecture videos are on YouTube; slides and Colab notebooks (synthetic data) are archived on Zenodo.",
-      "面向非信息专业研究生独立策划并主讲的三回英语线上系列课，于 2026 年 11 月 2、3、6 日举办，参加者分别为 8、9、14 人。讲义视频已发布于 YouTube，幻灯片与 Colab 笔记本（合成数据）已在 Zenodo 公开。",
-      "非情報系大学院生に向けて個人で企画・講義した全3回の英語オンライン講座。2026年11月2日・3日・6日に開催し、参加者は8名・9名・14名。講義動画はYouTube、スライドとColabノートブック（合成データ）はZenodoで公開。",
+      "I designed and taught three online classes in English for graduate students. Participants learned to turn research questions into image measurements, segment complex images and interpret growth curves. I published the videos, slides and Colab notebooks.",
+      "我独立设计并用英语为研究生讲授三讲在线课程，带领学员从研究问题出发，量化图像、分割复杂目标并解读生长曲线。课程视频、讲义和 Colab 练习均已公开。",
+      "大学院生向けに全3回の英語のオンライン講座を企画し、講師を務めました。研究の問いに沿った画像の計測、複雑な画像の領域分割、生長曲線の読み方を実習で教え、動画、スライド、Colabノートブックを公開しました。",
     ),
     links: [
       { label: localize("YouTube playlist", "YouTube 播放列表", "YouTube 再生リスト"), href: "https://www.youtube.com/playlist?list=PLSVeszjLI4ZQ" },
@@ -718,31 +753,31 @@ export const teaching: readonly TeachingItem[] = [
     period: "2025–2026",
     title: localize("Open educational resources (MAFF-commissioned)", "开放教学资源（农林水产省委托）", "オープン教材（農林水産省委託事業）"),
     text: localize(
-      "Independently planned, scripted, produced and edited three Japanese-language educational videos on deep learning in agriculture (49 min 51 s in total) for Hokkaido University's Smart Agriculture Education Hub; included in MAFF's smart-agriculture online materials.",
-      "为北海道大学智能农业教育基地独立承担 3 部日语农业深度学习教学视频的策划、撰稿、制作与编辑（共 49 分 51 秒），已列入农林水产省智能农业在线教材。",
-      "北海道大学スマート農業教育拠点のため、農業における深層学習に関する日本語教育動画3本（計49分51秒）の企画・構成、原稿執筆、制作・編集を単独で担当。農林水産省のスマート農業オンライン教材に収録。",
+      "I wrote, produced and edited three Japanese video lectures on deep learning in agriculture for Hokkaido University’s Smart Agriculture Education Hub. Japan’s Ministry of Agriculture, Forestry and Fisheries features the series (49 min 51 s) in its online course materials.",
+      "我为北海道大学智慧农业教育基地独立策划、撰稿、制作并剪辑了三部日语课程视频，讲解深度学习在农业中的应用。全系列共 49 分 51 秒，已入选日本农林水产省智慧农业在线教材。",
+      "北海道大学のスマート農業教育拠点で、農業における深層学習を解説する日本語の講義動画3本を企画し、脚本から制作、編集まで一人で担当しました。全49分51秒の動画は農林水産省のスマート農業オンライン教材に採用されています。",
     ),
   },
   {
     period: "2021–",
-    title: localize("Research advice and support, Hoshino Laboratory", "星野研究室研究建议与协助", "星野研究室の修士課程学生への研究支援"),
+    title: localize("Graduate mentoring at Hoshino Laboratory", "星野研究室研究生指导", "星野研究室での大学院生の研究支援"),
     text: localize(
-      "Since 2021, I have provided research advice and assistance to master's students in the Hoshino laboratory. I also designed a grape-imaging project and am carrying it out with a master's student under the faculty supervisor.",
-      "自 2021 年起为星野研究室硕士生提供研究建议与协助；另设计葡萄图像测量项目，在导师框架下与一名硕士生共同推进。",
-      "2021年から星野研究室の修士課程学生に研究上の助言・協力を行っている。ブドウ果実の画像計測プロジェクトを設計し、指導教員のもとで修士課程学生と共同で進めている。",
+      "Since 2021, I have mentored master’s students on research projects at Hoshino Laboratory. I designed a grape imaging study and am conducting it with a master’s student.",
+      "自 2021 年起，我在星野研究室为硕士生提供科研指导。我设计了葡萄成像研究课题，正与一名硕士生共同开展研究。",
+      "2021年から星野研究室で修士課程の学生に研究の助言をしています。ブドウの画像計測をテーマにした研究を立案し、修士課程の学生と共同で進めています。",
     ),
   },
   {
     period: "2023",
     title: localize(
-      "JSPS \"Hirameki☆Tokimeki Science\" co-instructor (teaching materials; hands-on guidance)",
-      "日本学术振兴会「ひらめき☆ときめきサイエンス」联合讲师（准备教材、实习指导）",
-      "日本学術振興会「ひらめき☆ときめきサイエンス」共同講師（教材準備・実習指導）",
+      "Co-instructor for JSPS “Hirameki☆Tokimeki Science”",
+      "JSPS「ひらめき☆ときめきサイエンス」联合讲师",
+      "日本学術振興会「ひらめき☆ときめきサイエンス」共同講師",
     ),
     text: localize(
-      "Hands-on plant and agricultural science activities for secondary-school students at the Field Science Center for Northern Biosphere.",
-      "在北方生物圈领域科学中心面向中学生开展植物与农业科学动手实验。",
-      "北方生物圏フィールド科学センターで、中高生向けに植物・農業科学の体験活動を担当。",
+      "I developed teaching materials and guided secondary school students through hands-on plant science and agriculture activities at Hokkaido University.",
+      "我在北海道大学编写教学材料，带领中学生动手开展植物科学和农业实验。",
+      "北海道大学で教材を作成し、中高生を対象に植物科学と農学の実習を指導しました。",
     ),
   },
   {
@@ -754,9 +789,9 @@ export const teaching: readonly TeachingItem[] = [
     period: "2013–2015",
     title: localize("Graduate teaching assistant, University of Denver", "研究生教学助理，丹佛大学", "大学院TA（デンバー大学）"),
     text: localize(
-      "Independently taught undergraduate laboratory sections in English for three academic years — general, organic, analytical and inorganic chemistry and biochemistry (~30 students per section).",
-      "连续 3 学年以英语独立承担本科化学实验课，涵盖普通、有机、分析、无机化学及生物化学（每班约 30 人）。",
-      "3年度にわたり学部の化学実験（一般・有機・分析・無機化学、生化学）を英語で単独担当（1クラス約30名）。",
+      "For three academic years, I independently taught undergraduate chemistry labs in English to classes of about 30 students. My courses covered general, organic, analytical and inorganic chemistry and biochemistry.",
+      "我连续三个学年用英语独立讲授本科实验课，每班约 30 人，涵盖普通化学、有机化学、分析化学、无机化学和生物化学。",
+      "3学年にわたり、1クラス約30名の学部生を対象に、一般化学、有機化学、分析化学、無機化学、生化学の実験を英語で単独担当しました。",
     ),
   },
 ] as const;
@@ -842,16 +877,16 @@ export const industry = [
     title: localize("Co-founder, Laboratory Technical Manager and Authorized Report Signatory", "共同创始人、实验室技术负责人、检测报告授权签字人", "共同創業者・試験所技術責任者・報告書授権署名者"),
     place: localize("Hebei Tongbiao Testing Technology Co., Ltd., China", "河北通标检测技术有限公司", "河北通標検測技術有限公司（中国）"),
     text: localize(
-      "Led capability building for approximately 1,480 food and related chemical test items/parameters — method verification and validation, personnel authorization and preparation for technical assessment under a quality system referencing ISO/IEC 17025; final technical review and sign-off of test reports.",
-      "主导约 1,480 项食品及相关化学检测项目/参数的能力建设，包括方法验证与确认、人员授权及技术评审准备（质量体系参照 ISO/IEC 17025）；承担检测报告的最终技术复核与签发。",
-      "食品および関連化学分析の約1,480項目・パラメータについて試験能力の構築を主導（方法の検証・妥当性確認、要員の認定、ISO/IEC 17025を参照した品質システムのもとでの技術審査準備）。試験報告書の最終技術審査と署名を担当。",
+      "I led method validation for a laboratory covering about 1,480 food and chemical test parameters. I authorized analysts, reviewed results and signed off on technical reports. I prepared the laboratory for technical assessment under a quality system based on ISO/IEC 17025.",
+      "我牵头建立了覆盖约 1,480 项食品及相关化学检测参数的技术体系，负责方法验证、人员授权和检测报告终审签发，并参照 ISO/IEC 17025 组织技术评审准备工作。",
+      "試験所を共同で立ち上げ、食品および関連する化学分析の約1,480項目に対応する体制を整えました。分析法の妥当性確認、担当者の承認、試験報告書の最終審査と署名を担い、ISO/IEC 17025を参照した品質システムのもとで技術審査の準備を統括しました。",
     ),
   },
   {
     period: localize("2016 – 2017", "2016 – 2017", "2016 – 2017"),
     title: localize("Quality Control Manager", "质量控制经理", "品質管理マネージャー"),
     place: localize("YIBO Inc., USA", "YIBO Inc.（美国）", "YIBO Inc.（米国）"),
-    text: localize("Food-chemistry testing and quality-assurance work.", "食品化学检验及质量保证工作。", "食品化学分析と品質保証業務。"),
+    text: localize("I managed quality control for food testing and performed chemical analyses.", "我负责食品检测质量控制，开展食品化学分析与质量保证工作。", "食品検査の品質管理を担当し、食品の化学分析と品質保証に取り組みました。"),
   },
 ] as const;
 
@@ -894,7 +929,7 @@ export const funding = {
 };
 
 export const service = [
-  { label: localize("Peer review", "同行评审", "査読"), text: localize("13 reports on 12 manuscripts across 6 journals in 2026 (all 13 verified on Web of Science): BMC Plant Biology, Scientific Reports, Postharvest Biology and Technology, Discover Plants, Smart Agricultural Technology, and The Horticulture Journal", "2026 年为 6 本期刊的 12 篇稿件完成 13 份审稿报告，全部 13 份均已获 Web of Science 核验：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology、The Horticulture Journal", "2026年に6誌の原稿12編に対し査読報告13件を提出（全13件がWeb of Scienceで確認済み）：BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology、The Horticulture Journal") },
+  { label: localize("Peer review", "同行评审", "査読"), text: localize("In 2026, I delivered 13 peer reviews of 12 manuscripts for six journals. Web of Science verified all 13 reports. I reviewed for BMC Plant Biology, Scientific Reports, Postharvest Biology and Technology, Discover Plants, Smart Agricultural Technology, and The Horticulture Journal.", "2026 年，我为 6 本期刊的 12 篇稿件完成 13 份审稿报告，全部通过 Web of Science 核验。审稿期刊包括 BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology 和 The Horticulture Journal。", "2026年に6誌の投稿論文12編を査読し、査読報告13件すべてがWeb of Scienceで認証されました。査読誌は BMC Plant Biology、Scientific Reports、Postharvest Biology and Technology、Discover Plants、Smart Agricultural Technology、The Horticulture Journal です。") },
   { label: localize("Memberships", "学会", "所属学会"), text: localize("Japanese Society for Horticultural Science; International Society for Horticultural Science; Japanese Society of Breeding", "日本园艺学会（JSHS）；国际园艺学会（ISHS）；日本育种学会（JSB）", "園芸学会（JSHS）、国際園芸学会（ISHS）、日本育種学会（JSB）") },
   { label: localize("Languages", "语言", "言語"), text: localize("Chinese (native); English (fluent); Japanese (everyday communication)", "中文（母语）；英语（流利）；日语（日常交流）", "中国語（母語）、英語（流暢）、日本語（日常会話と文書の読解）") },
 ] as const;
